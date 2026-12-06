@@ -71,3 +71,8 @@ draft: false
 - Daily coverage: 새 글이 없던 사이트(세컨드브러시, 트렌디움 AI, 요즘IT, flex AX Hub) 확인 결과 반영.
 - Updated `index.md` Raw sources description for 2026-12-06.
 - 개인정보·이메일 주소·`utm_*`·구독 관리 링크 미포함, 본문-only `sha256` 재계산 완료.
+
+## [2026-12-06] update | 당일 저녁분 Layer-2 증분 컴파일
+- Updated `concepts/ai-agent-governance.md`: AI 회의 기록 도구를 데이터 수집·접근권한·동의가 필요한 에이전트형 운영 대상으로 정리.
+- Updated `concepts/ai-evaluation-human-oversight.md`: 결과 정확도 외에 입력 수집·전송·보존·학습 정책을 사람 검증 범위에 포함.
+- Source: `raw/articles/2026-12-06-newsletter-site-digest.md`의 당일 저녁 보강분. 여행·비즈니스 일반 항목은 Layer-2의 AI/업무 주제 범위 밖이라 raw에만 보존.
