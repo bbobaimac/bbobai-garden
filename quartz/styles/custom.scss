@@ -1,48 +1,52 @@
 @use "./variables.scss" as *;
 
 /*
- * bbobai's Garden — quiet, Apple-inspired editorial skin.
- * Content structure and Quartz components remain unchanged; this stylesheet only
- * reshapes the visual hierarchy, reading rhythm, and interaction affordances.
+ * bbobai's Garden — Cohere-inspired knowledge interface.
+ * Quartz information architecture is preserved; this layer only changes visual
+ * tokens, typography, containment, and responsive presentation.
  */
 
 :root {
-  --apple-blue: #0071e3;
-  --apple-link: #0066cc;
-  --apple-blue-dark: #2997ff;
-  --apple-ink: #1d1d1f;
-  --apple-muted: #6e6e73;
-  --apple-surface: #ffffff;
-  --apple-canvas: #f5f5f7;
-  --apple-line: rgba(29, 29, 31, 0.12);
-  --apple-glass: rgba(255, 255, 255, 0.76);
-  --apple-shadow: 0 12px 34px rgba(0, 0, 0, 0.08);
+  --cohere-black: #000000;
+  --cohere-ink: #212121;
+  --cohere-muted: #74747d;
+  --cohere-faint: #93939f;
+  --cohere-blue: #1863dc;
+  --cohere-purple: #382357;
+  --cohere-purple-deep: #20162f;
+  --cohere-canvas: #ffffff;
+  --cohere-snow: #fafafa;
+  --cohere-card: #ffffff;
+  --cohere-line: #d9d9dd;
+  --cohere-soft-line: #f2f2f2;
+  --cohere-glass: rgba(255, 255, 255, 0.92);
 }
 
 body {
-  background: var(--apple-canvas);
-  color: var(--apple-ink);
+  background: var(--cohere-canvas);
+  color: var(--cohere-ink);
   font-family:
-    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Noto Sans KR", sans-serif;
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    "Noto Sans KR",
+    sans-serif;
   font-size: 16px;
-  letter-spacing: -0.012em;
-  line-height: 1.62;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.56;
 }
 
 ::selection {
-  background: color-mix(in srgb, var(--apple-blue) 26%, transparent);
-  color: var(--apple-ink);
+  background: color-mix(in srgb, var(--cohere-blue) 22%, transparent);
+  color: var(--cohere-black);
 }
 
 .page {
-  max-width: 1536px;
-  padding: 28px 34px 48px;
-  column-gap: 52px;
-}
-
-.page-header,
-.center > .page-header {
-  margin-bottom: 2.5rem;
+  max-width: 1600px;
+  padding: 28px 36px 56px;
+  column-gap: 48px;
 }
 
 .page-title,
@@ -53,158 +57,193 @@ article > h4,
 .explorer h2,
 .graph h3,
 .toc h3 {
-  color: var(--apple-ink);
+  color: var(--cohere-black);
   font-family:
-    -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", "Noto Sans KR", sans-serif;
+    "Space Grotesk",
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
 }
 
 .page-title {
-  font-size: 1.25rem;
-  font-weight: 650;
+  font-size: 1.05rem;
+  font-weight: 500;
   letter-spacing: -0.035em;
 }
 
+.page-header,
+.center > .page-header {
+  margin-bottom: 2.2rem;
+}
+
 article {
-  max-width: 748px;
+  max-width: 768px;
   margin: 0 auto;
-  padding: clamp(2rem, 4vw, 4.5rem) clamp(1.45rem, 5vw, 5rem);
-  background: var(--apple-surface);
-  border-radius: 24px;
-  box-shadow: var(--apple-shadow);
+  padding: clamp(2.2rem, 5vw, 4.75rem) clamp(1.5rem, 5vw, 5.25rem);
+  border: 1px solid var(--cohere-soft-line);
+  border-radius: 22px;
+  background: var(--cohere-card);
+  box-shadow: none;
 }
 
 article > h1 {
-  margin: 0 0 1.2rem;
-  font-size: clamp(2.6rem, 5vw, 4.45rem);
-  font-weight: 650;
-  line-height: 1.06;
-  letter-spacing: -0.055em;
+  margin: 0 0 1.25rem;
+  font-size: clamp(2.65rem, 5.2vw, 4.5rem);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.06em;
 }
 
 article > h2 {
-  margin-top: 4.2rem;
-  margin-bottom: 1.15rem;
-  font-size: clamp(1.75rem, 3vw, 2.5rem);
-  font-weight: 630;
+  margin-top: 4.5rem;
+  margin-bottom: 1.1rem;
+  font-size: clamp(1.85rem, 3vw, 2.9rem);
+  font-weight: 400;
   line-height: 1.12;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.045em;
 }
 
 article > h3 {
-  margin-top: 2.5rem;
-  margin-bottom: 0.85rem;
-  font-size: 1.3rem;
-  font-weight: 650;
-  line-height: 1.22;
-  letter-spacing: -0.025em;
+  margin-top: 2.7rem;
+  margin-bottom: 0.9rem;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
 }
 
 article p,
 article li {
-  color: rgba(29, 29, 31, 0.88);
+  color: var(--cohere-ink);
 }
 
 article p {
-  margin: 1.05rem 0;
+  margin: 1.08rem 0;
 }
 
 article ul,
 article ol {
-  padding-left: 1.3rem;
+  padding-left: 1.35rem;
 }
 
 article li + li {
-  margin-top: 0.42rem;
+  margin-top: 0.4rem;
 }
 
 a,
 a.internal,
 a.external {
-  color: var(--apple-link);
-  font-weight: 500;
-  background: transparent;
-  border-radius: 0;
   padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--cohere-ink);
+  font-weight: 500;
   text-decoration: none;
   text-underline-offset: 0.18em;
+  transition:
+    color 0.18s ease,
+    opacity 0.18s ease;
 }
 
 a:hover,
 a.internal:hover,
 a.external:hover {
-  color: var(--apple-blue);
-  text-decoration: underline;
+  color: var(--cohere-blue);
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--cohere-blue);
+  outline-offset: 3px;
 }
 
 article code {
-  padding: 0.14em 0.36em;
-  border-radius: 6px;
-  background: #f1f1f3;
-  color: #3a3a3c;
-  font-family: "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.86em;
+  padding: 0.12em 0.34em;
+  border-radius: 4px;
+  background: #f4f4f5;
+  color: #393943;
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.84em;
 }
 
 pre {
-  margin: 1.8rem 0;
-  padding: 1.3rem 1.45rem;
-  border: 1px solid rgba(29, 29, 31, 0.08);
-  border-radius: 16px;
-  background: #1d1d1f;
+  margin: 1.9rem 0;
+  padding: 1.35rem 1.5rem;
+  border: 1px solid #29213a;
+  border-radius: 22px;
+  background: var(--cohere-purple-deep);
   box-shadow: none;
 }
 
 pre code {
   background: transparent;
-  color: #f5f5f7;
+  color: #f8f6fb;
 }
 
 blockquote {
-  margin: 2rem 0;
-  padding: 0.25rem 0 0.25rem 1.25rem;
-  border-left: 3px solid var(--apple-blue);
-  color: var(--apple-muted);
-  font-size: 1.05rem;
+  margin: 2.1rem 0;
+  padding: 1.1rem 1.35rem;
+  border: 1px solid var(--cohere-line);
+  border-radius: 16px;
+  background: var(--cohere-snow);
+  color: var(--cohere-muted);
+  font-size: 1rem;
 }
 
 hr {
-  margin: 3.4rem 0;
-  border-color: var(--apple-line);
+  margin: 3.7rem 0;
+  border-color: var(--cohere-line);
 }
 
 .table-container,
 table {
-  border-radius: 14px;
+  border-radius: 16px;
 }
 
 table {
   overflow: hidden;
-  border: 1px solid var(--apple-line);
+  border: 1px solid var(--cohere-line);
 }
 
 th {
-  background: #f5f5f7;
-  color: var(--apple-ink);
+  background: var(--cohere-snow);
+  color: var(--cohere-black);
+  font-weight: 500;
 }
 
 td,
 th {
-  border-color: var(--apple-line);
+  border-color: var(--cohere-line);
 }
 
-/* Metadata should read like a calm caption, not an admin panel. */
 .content-meta,
 .content-meta > * {
-  color: var(--apple-muted);
-  font-size: 0.82rem;
+  color: var(--cohere-faint);
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.73rem;
+  letter-spacing: 0.02em;
 }
 
-.page-header + .center,
-.center {
-  min-width: 0;
+.content-meta::before {
+  content: "KNOWLEDGE NOTE";
+  margin-right: 0.75rem;
+  color: var(--cohere-faint);
+  font-size: 0.67rem;
+  letter-spacing: 0.08em;
 }
 
-/* Floating, translucent navigation surfaces. */
+.breadcrumb-container {
+  max-width: 768px;
+  margin: 0 auto 1.15rem;
+  color: var(--cohere-faint);
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+}
+
+/* Cool-gray containment, rather than shadows, establishes the page structure. */
 .left.sidebar,
 .right.sidebar {
   align-self: start;
@@ -218,11 +257,9 @@ th {
 .left.sidebar {
   height: fit-content;
   padding: 18px 16px;
-  border: 1px solid rgba(29, 29, 31, 0.08);
-  border-radius: 18px;
-  background: var(--apple-glass);
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
-  backdrop-filter: saturate(180%) blur(18px);
+  border: 1px solid var(--cohere-line);
+  border-radius: 22px;
+  background: var(--cohere-glass);
 }
 
 .right.sidebar {
@@ -232,10 +269,11 @@ th {
 .explorer h2,
 .graph h3,
 .toc h3 {
-  margin: 0 0 0.82rem;
-  font-size: 0.78rem;
-  font-weight: 650;
-  letter-spacing: 0.02em;
+  margin: 0 0 0.9rem;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.7rem;
+  font-weight: 400;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
 }
 
@@ -245,26 +283,26 @@ th {
 }
 
 .explorer a {
-  color: rgba(29, 29, 31, 0.76);
-  font-weight: 520;
+  color: var(--cohere-ink);
+  font-weight: 400;
 }
 
 .explorer a:hover {
-  color: var(--apple-blue);
+  color: var(--cohere-blue);
 }
 
 .search > .search-button {
   min-height: 38px;
-  border: 1px solid rgba(29, 29, 31, 0.12);
-  border-radius: 10px;
-  background: rgba(255, 255, 255, 0.7);
-  color: var(--apple-muted);
+  border: 1px solid var(--cohere-line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--cohere-ink);
   box-shadow: none;
 }
 
 .search > .search-button:hover {
-  border-color: color-mix(in srgb, var(--apple-blue) 45%, transparent);
-  color: var(--apple-link);
+  border-color: var(--cohere-blue);
+  color: var(--cohere-blue);
 }
 
 .darkmode,
@@ -275,15 +313,15 @@ th {
 .graph,
 .toc,
 .backlinks {
-  margin-bottom: 1.7rem;
+  margin-bottom: 1.85rem;
 }
 
 .graph-outer {
   overflow: hidden;
-  border: 1px solid rgba(29, 29, 31, 0.1);
-  border-radius: 18px;
-  background: rgba(255, 255, 255, 0.72);
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.035);
+  border: 1px solid var(--cohere-line);
+  border-radius: 22px;
+  background: var(--cohere-snow);
+  box-shadow: none;
 }
 
 .toc {
@@ -292,79 +330,92 @@ th {
 
 .toc a,
 .backlinks a {
-  color: rgba(29, 29, 31, 0.7);
+  color: color-mix(in srgb, var(--cohere-ink) 72%, transparent);
   font-size: 0.86rem;
-  font-weight: 500;
-  opacity: 1;
-}
-
-:root[saved-theme="dark"] .toc a,
-:root[saved-theme="dark"] .backlinks a {
-  color: rgba(245, 245, 247, 0.68);
+  font-weight: 400;
   opacity: 1;
 }
 
 .toc a:hover,
 .backlinks a:hover {
-  color: var(--apple-link);
-}
-
-.breadcrumb-container {
-  margin: 0 auto 1.2rem;
-  max-width: 748px;
-  color: var(--apple-muted);
-  font-size: 0.82rem;
+  color: var(--cohere-blue);
 }
 
 .page-footer {
-  max-width: 748px;
-  margin: 2.2rem auto 0;
-  padding: 1.2rem 0 0;
-  border-top: 1px solid var(--apple-line);
-  color: var(--apple-muted);
-  font-size: 0.78rem;
+  max-width: 768px;
+  margin: 2.35rem auto 0;
+  padding: 1.35rem 0 0;
+  border-top: 1px solid var(--cohere-line);
+  color: var(--cohere-faint);
+  font-size: 0.76rem;
 }
 
-/* Dark mode preserves the restrained black-on-black Apple product-page feeling. */
+/* A single violet band gives technical materials a Cohere-like dramatic moment. */
+article:has(pre) pre:first-of-type {
+  background: linear-gradient(135deg, #492b70 0%, var(--cohere-purple-deep) 72%);
+}
+
 :root[saved-theme="dark"] {
-  --apple-ink: #f5f5f7;
-  --apple-muted: #a1a1a6;
-  --apple-surface: #1d1d1f;
-  --apple-canvas: #000000;
-  --apple-line: rgba(245, 245, 247, 0.14);
-  --apple-glass: rgba(29, 29, 31, 0.72);
-  --apple-link: #2997ff;
-  --apple-shadow: none;
+  --cohere-black: #ffffff;
+  --cohere-ink: #eeeeef;
+  --cohere-muted: #b9b7c0;
+  --cohere-faint: #a09ba9;
+  --cohere-canvas: #17171c;
+  --cohere-snow: #201f26;
+  --cohere-card: #1d1c22;
+  --cohere-line: #3b3943;
+  --cohere-soft-line: #2b2a31;
+  --cohere-glass: rgba(29, 28, 34, 0.94);
+}
+
+:root[saved-theme="dark"] ::selection {
+  color: #ffffff;
 }
 
 :root[saved-theme="dark"] article p,
 :root[saved-theme="dark"] article li {
-  color: rgba(245, 245, 247, 0.84);
+  color: #eeeeef;
+}
+
+:root[saved-theme="dark"] a,
+:root[saved-theme="dark"] a.internal,
+:root[saved-theme="dark"] a.external,
+:root[saved-theme="dark"] .explorer a {
+  color: #eeeeef;
+}
+
+:root[saved-theme="dark"] a:hover,
+:root[saved-theme="dark"] a.internal:hover,
+:root[saved-theme="dark"] a.external:hover,
+:root[saved-theme="dark"] .explorer a:hover {
+  color: #6d9eff;
 }
 
 :root[saved-theme="dark"] article code {
-  background: #2a2a2d;
-  color: #f5f5f7;
+  background: #2a2931;
+  color: #fafafa;
 }
 
 :root[saved-theme="dark"] .search > .search-button,
 :root[saved-theme="dark"] .graph-outer {
-  border-color: rgba(245, 245, 247, 0.14);
-  background: rgba(29, 29, 31, 0.82);
+  border-color: var(--cohere-line);
+  background: var(--cohere-snow);
 }
 
-:root[saved-theme="dark"] .explorer a {
-  color: rgba(245, 245, 247, 0.77);
+:root[saved-theme="dark"] .toc a,
+:root[saved-theme="dark"] .backlinks a {
+  color: rgba(238, 238, 239, 0.76);
+  opacity: 1;
 }
 
 @media all and ($tablet) {
   .page {
-    padding: 20px 24px 36px;
+    padding: 20px 24px 40px;
     column-gap: 28px;
   }
 
   article {
-    padding: 2.6rem clamp(1.5rem, 5vw, 3.6rem);
+    padding: 2.7rem clamp(1.55rem, 5vw, 3.8rem);
   }
 
   .right.sidebar {
@@ -375,21 +426,21 @@ th {
 
 @media all and ($mobile) {
   .page {
-    padding: 12px 14px 32px;
+    padding: 12px 14px 34px;
   }
 
   article {
     margin: 0;
-    padding: 2.15rem 1.25rem 2.5rem;
-    border-radius: 18px;
+    padding: 2.2rem 1.3rem 2.65rem;
+    border-radius: 22px;
   }
 
   article > h1 {
-    font-size: clamp(2.25rem, 12vw, 3.15rem);
+    font-size: clamp(2.3rem, 12vw, 3.25rem);
   }
 
   article > h2 {
-    margin-top: 3.3rem;
+    margin-top: 3.5rem;
   }
 
   .left.sidebar {
