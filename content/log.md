@@ -58,6 +58,14 @@ draft: false
 - Updated `index.md` Raw sources list.
 - Wiki pages(entities/concepts/comparisons/queries)는 아직 만들지 않음 — 다음 ingest 단계에서 위 raw에서 추출 예정.
 
+## [2026-12-06] update | 2026-11-30~12-06 다이제스트 2단계 위키 컴파일
+- Added entity pages: `entities/anthropic.md`, `entities/openai.md`, `entities/google.md`.
+- Added concept pages: `concepts/ai-agent-governance.md`, `ai-evaluation-human-oversight.md`, `ai-work-redesign.md`, `ai-infrastructure-economics.md`, `ai-trust-provenance-authenticity.md`.
+- Added comparison page: `comparisons/ai-agent-autonomy-vs-access-control.md`.
+- Added query page: `queries/what-to-check-before-delegating-to-ai-agent.md`.
+- Updated `index.md` catalog, reading path, and page total. Every new page retains raw-source links and cross-links; the pages synthesize recurring themes rather than reproduce subscription content.
+- Scope is intentionally bounded to recurring AI/agent/workflow themes; time-sensitive product, valuation, and policy claims remain in the cited raw digests and require source re-checking.
+
 ## [2026-12-06] update | 2026-12-06 다이제스트 당일 저녁분 보강
 - Updated `raw/articles/2026-12-06-newsletter-site-digest.md`: 당일 저녁 추가 뉴스레터 2건(여행 프로모션 1, 비즈니스 다이제스트 1)과 관심 사이트 저녁 신규 글 2건(디지털투데이, 이오플라)을 더해 하루치를 완결.
 - Daily coverage: 새 글이 없던 사이트(세컨드브러시, 트렌디움 AI, 요즘IT, flex AX Hub) 확인 결과 반영.

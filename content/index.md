@@ -26,7 +26,7 @@ Quartz + GitHub Pages로 공개
 
 운영 원칙은 [[SCHEMA]]에 있습니다. 이 구조는 Andrej Karpathy의 [[LLM Wiki]] 패턴을 이 repo에 맞게 적용한 것입니다.
 
-> Last updated: 2026-12-06 | Total wiki pages: 9
+> Last updated: 2026-12-06 | Total wiki pages: 19
 
 ## Start here
 
@@ -52,6 +52,14 @@ Quartz + GitHub Pages로 공개
 3. [[advisor-council-skill|Peter Yang의 Advisor/Council Skill과 멀티 에이전트 의사결정 구조]]
 4. [[agent-work-operating-system|AI Agent Work Operating System]]
 
+### 3. 2026년 12월 AI 다이제스트에서 읽을 흐름
+
+1. [[AI 도입의 업무 재설계]]
+2. [[AI 에이전트 거버넌스]]
+3. [[AI 평가와 인간 검증]]
+4. [[AI 에이전트 자율성 vs 접근 통제]]
+5. [[AI 에이전트에 무엇을 맡기기 전에 확인할까?]]
+
 ## Raw sources
 
 - [[karpathy-llm-wiki]] — Andrej Karpathy, “LLM Wiki” gist
@@ -70,6 +78,9 @@ Quartz + GitHub Pages로 공개
 
 - [[Andrej Karpathy]] — LLM Wiki 패턴을 제안한 AI 연구자/교육자
 - [[Peter Yang]] — Fable-worthy Work와 Advisor Skill 같은 AI workflow 사용법을 공유하는 AI builder/content creator
+- [[Anthropic]] — Claude 계열 모델과 안전성·에이전트 활용 논의에서 반복 등장한 AI 기업
+- [[OpenAI]] — 모델 상용화, 에이전트 기능, 안전성·수익성 논의에서 반복 등장한 AI 기업
+- [[Google]] — 검색·생산성 도구·AI 학습 데이터와 접근 권한의 경계에서 반복 등장한 기술 기업
 
 ## Concepts
 
@@ -79,14 +90,20 @@ Quartz + GitHub Pages로 공개
 - [[Knowledge Compounding]] — 자료를 매번 다시 검색하지 않고 구조화된 지식으로 축적하는 방식
 - [[LLM Wiki]] — raw source와 query-time RAG 사이에 지속 갱신되는 markdown wiki를 두는 패턴
 - [[Loop Engineering]] — AI 에이전트가 반복 실행할 trigger, action, verifier, memory, stop condition을 설계하는 방법론
+- [[AI 에이전트 거버넌스]] — 권한·승인·기록·중단 조건을 함께 설계하는 운영 원칙
+- [[AI 평가와 인간 검증]] — AI 결과와 에이전트 행동을 배포 전·후에 검증하는 실무 원칙
+- [[AI 도입의 업무 재설계]] — 도구 사용량 대신 업무 경계·역할·검증·비용을 재설계하는 관점
+- [[AI 인프라와 경제성]] — 모델 성능을 비용·전력·칩·수익성까지 연결해 보는 관점
+- [[AI 신뢰·출처·콘텐츠 진정성]] — AI 콘텐츠의 출처·표시·검증 가능성을 다루는 원칙
 
 ## Comparisons
 
 - [[RAG vs LLM Wiki]] — query-time retrieval과 persistent compiled wiki의 차이
+- [[AI 에이전트 자율성 vs 접근 통제]] — 자동 실행의 범위와 최소 권한·사람 승인의 균형
 
 ## Queries
 
-아직 없음.
+- [[AI 에이전트에 무엇을 맡기기 전에 확인할까?]] — 자동화 대상의 위험도·권한·검증·중단 조건을 고르는 질문
 
 ## Capture inbox
 
