@@ -57,3 +57,9 @@ draft: false
 - Scope: 구독형 Gmail 뉴스레터/정보성 메일과 관심 사이트 10곳(AI타임스, AI매터스, TechRadar, 디지털투데이, 세컨드브러시, 트렌디움 AI, 이오플라, flex AX Hub, 요즘IT, 용데브)의 새 글. 제목·출처·요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터는 제거.
 - Updated `index.md` Raw sources list.
 - Wiki pages(entities/concepts/comparisons/queries)는 아직 만들지 않음 — 다음 ingest 단계에서 위 raw에서 추출 예정.
+
+## [2026-12-06] update | 2026-12-06 다이제스트 당일 저녁분 보강
+- Updated `raw/articles/2026-12-06-newsletter-site-digest.md`: 당일 저녁 추가 뉴스레터 2건(여행 프로모션 1, 비즈니스 다이제스트 1)과 관심 사이트 저녁 신규 글 2건(디지털투데이, 이오플라)을 더해 하루치를 완결.
+- Daily coverage: 새 글이 없던 사이트(세컨드브러시, 트렌디움 AI, 요즘IT, flex AX Hub) 확인 결과 반영.
+- Updated `index.md` Raw sources description for 2026-12-06.
+- 개인정보·이메일 주소·`utm_*`·구독 관리 링크 미포함, 본문-only `sha256` 재계산 완료.

@@ -64,7 +64,7 @@ Quartz + GitHub Pages로 공개
 - `raw/articles/2026-12-03-newsletter-site-digest.md` — 2026-12-03 뉴스레터 11건·관심 사이트 새 글 다이제스트
 - `raw/articles/2026-12-04-newsletter-site-digest.md` — 2026-12-04 뉴스레터 11건·관심 사이트 새 글 다이제스트
 - `raw/articles/2026-12-05-newsletter-site-digest.md` — 2026-12-05 뉴스레터 3건·관심 사이트 새 글 22건 다이제스트
-- `raw/articles/2026-12-06-newsletter-site-digest.md` — 2026-12-06 뉴스레터 4건·관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-06-newsletter-site-digest.md` — 2026-12-06 뉴스레터 6건·관심 사이트 새 글 다이제스트
 
 ## Entities
 
