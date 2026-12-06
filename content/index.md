@@ -6,7 +6,7 @@ tags:
   - llm-wiki
   - knowledge-management
 created: 2026-06-21
-updated: 2026-07-06
+updated: 2026-12-06
 draft: false
 ---
 
@@ -26,7 +26,7 @@ Quartz + GitHub Pages로 공개
 
 운영 원칙은 [[SCHEMA]]에 있습니다. 이 구조는 Andrej Karpathy의 [[LLM Wiki]] 패턴을 이 repo에 맞게 적용한 것입니다.
 
-> Last updated: 2026-07-06 | Total wiki pages: 9
+> Last updated: 2026-12-06 | Total wiki pages: 9
 
 ## Start here
 
@@ -58,6 +58,13 @@ Quartz + GitHub Pages로 공개
 - [[hpd.ai — 프롬프트는 끝났다, 이제 루프를 짠다]] — hpd.ai의 Loop Engineering 캡처 요약
 - [[peter-yang-fable-worthy-work]] — Peter Yang의 Fable 5 사용 전략 source notes
 - [[peter-yang-advisor-skill]] — Peter Yang의 Advisor Skill source notes
+- `raw/articles/2026-11-30-newsletter-site-digest.md` — 2026-11-30 뉴스레터 14건·관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-01-newsletter-site-digest.md` — 2026-12-01 뉴스레터 14건·관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-02-newsletter-site-digest.md` — 2026-12-02 뉴스레터 14건·관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-03-newsletter-site-digest.md` — 2026-12-03 뉴스레터 11건·관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-04-newsletter-site-digest.md` — 2026-12-04 뉴스레터 11건·관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-05-newsletter-site-digest.md` — 2026-12-05 뉴스레터 3건·관심 사이트 새 글 22건 다이제스트
+- `raw/articles/2026-12-06-newsletter-site-digest.md` — 2026-12-06 뉴스레터 4건·관심 사이트 새 글 다이제스트
 
 ## Entities
 

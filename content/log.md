@@ -51,3 +51,9 @@ draft: false
 - Added comparison page: `comparisons/rag-vs-llm-wiki.md`.
 - Updated `index.md` with reading paths and a cleaner catalog.
 - Updated cross-links in `concepts/llm-wiki.md`, `concepts/loop-engineering.md`, `concepts/fable-worthy-work.md`, and `concepts/advisor-council-skill.md`.
+
+## [2026-12-06] ingest | 2026-11-30~12-06 뉴스레터·관심 사이트 다이제스트
+- Added raw digests: `raw/articles/2026-11-30-newsletter-site-digest.md`, `2026-12-01-…`, `2026-12-02-…`, `2026-12-03-…`, `2026-12-04-…`, `2026-12-05-…`, `2026-12-06-newsletter-site-digest.md`.
+- Scope: 구독형 Gmail 뉴스레터/정보성 메일과 관심 사이트 10곳(AI타임스, AI매터스, TechRadar, 디지털투데이, 세컨드브러시, 트렌디움 AI, 이오플라, flex AX Hub, 요즘IT, 용데브)의 새 글. 제목·출처·요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터는 제거.
+- Updated `index.md` Raw sources list.
+- Wiki pages(entities/concepts/comparisons/queries)는 아직 만들지 않음 — 다음 ingest 단계에서 위 raw에서 추출 예정.

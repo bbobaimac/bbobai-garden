@@ -40,6 +40,7 @@ content/
 - `raw/`의 파일은 source of truth이므로 생성 후 원칙적으로 수정하지 않는다.
 - private vault `second`의 원본 노트를 이 repo에 그대로 복사하지 않는다.
 - 웹 캡처도 public GitHub repo에 올라간다는 점을 전제로 저작권, 개인정보, 민감정보를 확인한다.
+- 구독형 뉴스레터의 원문·상세 요약, 메일 본문 등 비공개 자료는 public repo 밖의 private raw 저장소에 분리 보관한다. 이 repo에는 공개 가능한 짧은 요약, 출처 URL, 캡처 메타데이터만 둔다.
 - 원자료 전문 공개가 부적절하면 `raw/`에는 짧은 인용, URL, 나의 요약 메모, 캡처 메타데이터만 둔다.
 
 ## Raw frontmatter
