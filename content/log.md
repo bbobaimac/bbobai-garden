@@ -57,3 +57,11 @@ draft: false
 - Scope: 구독형 Gmail 뉴스레터/정보성 메일과 관심 사이트 10곳(AI타임스, AI매터스, TechRadar, 디지털투데이, 세컨드브러시, 트렌디움 AI, 이오플라, flex AX Hub, 요즘IT, 용데브)의 새 글. 제목·출처·요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터는 제거.
 - Updated `index.md` Raw sources list.
 - Wiki pages(entities/concepts/comparisons/queries)는 아직 만들지 않음 — 다음 ingest 단계에서 위 raw에서 추출 예정.
+
+## [2026-12-06] update | 2026-11-30~12-06 다이제스트 2단계 위키 컴파일
+- Added entity pages: `entities/anthropic.md`, `entities/openai.md`, `entities/google.md`.
+- Added concept pages: `concepts/ai-agent-governance.md`, `ai-evaluation-human-oversight.md`, `ai-work-redesign.md`, `ai-infrastructure-economics.md`, `ai-trust-provenance-authenticity.md`.
+- Added comparison page: `comparisons/ai-agent-autonomy-vs-access-control.md`.
+- Added query page: `queries/what-to-check-before-delegating-to-ai-agent.md`.
+- Updated `index.md` catalog, reading path, and page total. Every new page retains raw-source links and cross-links; the pages synthesize recurring themes rather than reproduce subscription content.
+- Scope is intentionally bounded to recurring AI/agent/workflow themes; time-sensitive product, valuation, and policy claims remain in the cited raw digests and require source re-checking.

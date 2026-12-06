@@ -1,0 +1,43 @@
+---
+title: "AI 인프라와 경제성"
+description: "모델 능력 경쟁을 비용, 전력·칩·데이터센터, 수익성, 대체 가능성까지 함께 보는 관점"
+type: concept
+tags:
+  - ai
+  - llm
+  - research
+  - workflow
+sources:
+  - raw/articles/2026-11-30-newsletter-site-digest.md
+  - raw/articles/2026-12-01-newsletter-site-digest.md
+  - raw/articles/2026-12-02-newsletter-site-digest.md
+  - raw/articles/2026-12-04-newsletter-site-digest.md
+  - raw/articles/2026-12-05-newsletter-site-digest.md
+  - raw/articles/2026-12-06-newsletter-site-digest.md
+created: 2026-12-06
+updated: 2026-12-06
+confidence: medium
+draft: false
+---
+
+# AI 인프라와 경제성
+
+AI 인프라와 경제성은 모델 성능을 GPU·데이터센터·전력·추론 비용·수요·매출의 연결된 시스템으로 보는 관점이다. 다이제스트는 대규모 데이터센터 투자, 칩 공급·수출통제, 모델 개발비 하락 가능성, 매출 전망과 현금 소진 우려를 동시에 다룬다.
+
+## 관찰 프레임
+
+- **공급**: 칩·전력·냉각·데이터센터·네트워크가 실제 확장 속도를 제한한다.
+- **단가**: 학습과 추론 비용이 내려가도, 통합·운영·검증 비용까지 자동으로 낮아지지는 않는다.
+- **수요**: 사용량 증가가 유료 전환·반복 사용·조직 성과로 이어지는지 별도 측정이 필요하다.
+- **리스크**: 자본·공급망·규제·보안 사건은 제품 능력과 독립적으로 투자·도입 계획을 바꿀 수 있다.
+
+## 위키에서의 사용
+
+이 페이지는 특정 기업의 투자 판단을 위한 자료가 아니다. [[OpenAI]], [[Anthropic]] 같은 사례를 읽을 때 제품 발표와 시장·비용 주장에 같은 확신도를 부여하지 않기 위한 분리 프레임이다.
+
+## Related
+
+- [[AI 도입의 업무 재설계]]
+- [[AI 평가와 인간 검증]]
+- [[OpenAI]]
+- [[Google]]
