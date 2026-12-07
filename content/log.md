@@ -82,3 +82,10 @@ draft: false
 - Scope: 구독형 뉴스레터·정보성 메일 14건과 관심 사이트 10곳(AI타임스, AI매터스, TechRadar, 디지털투데이, 세컨드브러시, 트렌디움 AI, 이오플라, flex AX Hub, 요즘IT, 용데브)의 새 글 26건. 제목·출처·1~2줄 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외.
 - Updated `index.md` Raw sources list and last-updated date.
 - 본문-only `sha256` 기록. Layer-2(entities/concepts) 페이지는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(에이전트 오케스트레이션 비용, AI 모델 보안 등급, 교육용 생성형 3D 자료)를 검토.
+
+## [2026-12-08] update | 2026-12-07 다이제스트 Layer-2 증분 컴파일
+- Source boundary: `raw/articles/2026-12-07-newsletter-site-digest.md` 하나만 사용했으며 raw는 수정하지 않음.
+- Updated `concepts/ai-infrastructure-economics.md`: 토큰 가격 대신 완료당 총비용·재작업·검토·실행 환경을 포함하는 에이전트 비용 측정 관점 추가.
+- Updated `concepts/ai-evaluation-human-oversight.md`: 모델 평가 결과와 실제 실행 환경을 분리하고 verifier·도구 기록을 확인하는 원칙 추가.
+- Updated `concepts/ai-agent-governance.md`: 모델 가중치·고위험 평가 자료·보안 연구 산출물의 접근·보존·공유 경계 원칙 추가.
+- Updated `index.md`의 12월 다이제스트 읽기 경로. 기사별 페이지, 교육용 3D 제작, 일회성 제품·시장·정책 보도는 지속적 지식 구조에 충분히 반복되지 않아 raw에만 보존.

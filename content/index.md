@@ -6,7 +6,7 @@ tags:
   - llm-wiki
   - knowledge-management
 created: 2026-06-21
-updated: 2026-12-07
+updated: 2026-12-08
 draft: false
 ---
 
@@ -26,7 +26,7 @@ Quartz + GitHub Pages로 공개
 
 운영 원칙은 [[SCHEMA]]에 있습니다. 이 구조는 Andrej Karpathy의 [[LLM Wiki]] 패턴을 이 repo에 맞게 적용한 것입니다.
 
-> Last updated: 2026-12-07 | Total wiki pages: 19
+> Last updated: 2026-12-08 | Total wiki pages: 19
 
 ## Start here
 
@@ -58,7 +58,8 @@ Quartz + GitHub Pages로 공개
 2. [[AI 에이전트 거버넌스]]
 3. [[AI 평가와 인간 검증]]
 4. [[AI 에이전트 자율성 vs 접근 통제]]
-5. [[AI 에이전트에 무엇을 맡기기 전에 확인할까?]]
+5. [[AI 인프라와 경제성]]
+6. [[AI 에이전트에 무엇을 맡기기 전에 확인할까?]]
 
 ## Raw sources
 
