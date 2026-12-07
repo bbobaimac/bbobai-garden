@@ -76,3 +76,9 @@ draft: false
 - Updated `concepts/ai-agent-governance.md`: AI 회의 기록 도구를 데이터 수집·접근권한·동의가 필요한 에이전트형 운영 대상으로 정리.
 - Updated `concepts/ai-evaluation-human-oversight.md`: 결과 정확도 외에 입력 수집·전송·보존·학습 정책을 사람 검증 범위에 포함.
 - Source: `raw/articles/2026-12-06-newsletter-site-digest.md`의 당일 저녁 보강분. 여행·비즈니스 일반 항목은 Layer-2의 AI/업무 주제 범위 밖이라 raw에만 보존.
+
+## [2026-12-07] ingest | 2026-12-07 뉴스레터·관심 사이트 다이제스트
+- Added `raw/articles/2026-12-07-newsletter-site-digest.md`.
+- Scope: 구독형 뉴스레터·정보성 메일 14건과 관심 사이트 10곳(AI타임스, AI매터스, TechRadar, 디지털투데이, 세컨드브러시, 트렌디움 AI, 이오플라, flex AX Hub, 요즘IT, 용데브)의 새 글 26건. 제목·출처·1~2줄 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외.
+- Updated `index.md` Raw sources list and last-updated date.
+- 본문-only `sha256` 기록. Layer-2(entities/concepts) 페이지는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(에이전트 오케스트레이션 비용, AI 모델 보안 등급, 교육용 생성형 3D 자료)를 검토.
