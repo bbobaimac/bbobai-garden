@@ -5,7 +5,7 @@ source_kind: capture
 source_url: "https://hpd.ai"
 author: "@hpd.ai"
 ingested: 2026-06-22
-sha256: "acbdfc91f476a9347eb16d9d4868bd619b0bb398964fb5fbb7f1c9b5a94560ff"
+sha256: "b548d90089e1fd32c48efaac6e7da7019c090427c9abdfbae5258d0437454a04"
 draft: false
 ---
 

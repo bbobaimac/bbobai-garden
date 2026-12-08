@@ -89,3 +89,8 @@ draft: false
 - Updated `concepts/ai-evaluation-human-oversight.md`: 모델 평가 결과와 실제 실행 환경을 분리하고 verifier·도구 기록을 확인하는 원칙 추가.
 - Updated `concepts/ai-agent-governance.md`: 모델 가중치·고위험 평가 자료·보안 연구 산출물의 접근·보존·공유 경계 원칙 추가.
 - Updated `index.md`의 12월 다이제스트 읽기 경로. 기사별 페이지, 교육용 3D 제작, 일회성 제품·시장·정책 보도는 지속적 지식 구조에 충분히 반복되지 않아 raw에만 보존.
+
+## [2026-12-08] lint | Legacy raw SHA-256 normalization
+- Verified all raw Markdown files against the `body-only sha256` rule in `SCHEMA.md`.
+- Corrected only the `sha256` frontmatter metadata for four legacy raw sources: `hpd-loop-engineering.md`, `karpathy-llm-wiki.md`, `peter-yang-advisor-skill.md`, and `peter-yang-fable-worthy-work.md`.
+- Raw bodies were not changed; the corrected hashes match the current bodies exactly.

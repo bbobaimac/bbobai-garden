@@ -5,7 +5,7 @@ source_kind: article
 source_url: "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f"
 author: "Andrej Karpathy"
 ingested: 2026-06-21
-sha256: "dc3efe98ae62f23dd08acad13aba2e95287beb20b6bec2f4af0423557fe37401"
+sha256: "5b60c4b4f8d6bd0a523cfb64254e9a3ab70932f0411b61c14f43eaa04da6b5e2"
 draft: false
 ---
 

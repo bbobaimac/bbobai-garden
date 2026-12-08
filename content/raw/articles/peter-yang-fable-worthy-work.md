@@ -5,7 +5,7 @@ source_kind: transcript
 source_url: https://youtu.be/5CBnWGP5vIs
 author: "Peter Yang"
 ingested: 2026-07-06
-sha256: "fe6cb4bdd7eee5448e5449053a019422d77377df33af85c798a3f46d3064160c"
+sha256: "0e3d20ce69ee25a3d84166590c7b234e70bc5d59f03ad377865f4bbdcafebfe2"
 draft: false
 ---
 
