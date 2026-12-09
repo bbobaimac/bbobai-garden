@@ -26,7 +26,7 @@ Quartz + GitHub Pages로 공개
 
 운영 원칙은 [[SCHEMA]]에 있습니다. 이 구조는 Andrej Karpathy의 [[LLM Wiki]] 패턴을 이 repo에 맞게 적용한 것입니다.
 
-> Last updated: 2026-12-08 | Total wiki pages: 19
+> Last updated: 2026-12-09 | Total wiki pages: 19
 
 ## Start here
 

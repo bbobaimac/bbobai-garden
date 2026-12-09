@@ -94,3 +94,7 @@ draft: false
 - Verified all raw Markdown files against the `body-only sha256` rule in `SCHEMA.md`.
 - Corrected only the `sha256` frontmatter metadata for four legacy raw sources: `hpd-loop-engineering.md`, `karpathy-llm-wiki.md`, `peter-yang-advisor-skill.md`, and `peter-yang-fable-worthy-work.md`.
 - Raw bodies were not changed; the corrected hashes match the current bodies exactly.
+
+## [2026-12-09] lint | Layer-2 wikilink repair
+- Updated `concepts/loop-engineering.md` to point its source mention at the existing `raw/articles/hpd-loop-engineering.md` page slug.
+- Updated `index.md` date; raw sources were not modified.

@@ -10,7 +10,7 @@ tags:
 sources:
   - raw/articles/hpd-loop-engineering.md
 created: 2026-06-22
-updated: 2026-07-06
+updated: 2026-12-09
 confidence: medium
 draft: false
 ---
@@ -19,7 +19,7 @@ draft: false
 
 **Loop Engineering**은 AI 에이전트에게 매번 단발성 프롬프트를 주는 대신, 에이전트가 반복적으로 실행할 **루프**를 설계하는 접근이다. 핵심은 “무엇을 시킬까?”보다 “언제 시작하고, 무엇을 반복하며, 어떤 신호를 보고 멈출까?”를 명시하는 데 있다.
 
-[[hpd.ai — 프롬프트는 끝났다, 이제 루프를 짠다]] 캡처는 이 변화를 “프롬프트의 시대에서 루프의 시대로” 이동하는 흐름으로 요약한다.
+[[hpd-loop-engineering|hpd.ai — 프롬프트는 끝났다, 이제 루프를 짠다]] 캡처는 이 변화를 “프롬프트의 시대에서 루프의 시대로” 이동하는 흐름으로 요약한다.
 
 ## 핵심 구조
 
