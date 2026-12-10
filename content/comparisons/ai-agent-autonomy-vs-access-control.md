@@ -13,8 +13,10 @@ sources:
   - raw/articles/2026-12-04-newsletter-site-digest.md
   - raw/articles/2026-12-05-newsletter-site-digest.md
   - raw/articles/2026-12-06-newsletter-site-digest.md
+  - raw/articles/2026-12-09-newsletter-site-digest.md
+  - raw/articles/2026-12-10-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-10
 confidence: medium
 draft: false
 ---
@@ -31,6 +33,9 @@ AI 에이전트의 가치는 반복 작업을 끝까지 수행하는 데서 나�
 | 주된 위험 | 오작동의 대외 확산, 비용·권한 과다 사용 | 병목, 사람 검토 피로, 낮은 자동화 효과 |
 | 적합한 작업 | 되돌릴 수 있는 분류·초안·내부 조회 | 결제·외부 게시·계정 변경·민감정보 처리 |
 | 필요한 보완 | 한도·샌드박스·로그·재현 시험 | 명확한 승인 SLA·예외 규칙·검토 도구 |
+| 위임 신원·책임 | 위임 범위·행위 주체·실행 기록을 증명 | 역할별 권한·승인자·사고 시 책임 귀속을 명시 |
+
+금융 서비스의 에이전트 식별자·책임 요구와 에이전트용 인증 표준 논의는 자율성의 수준을 읽기/쓰기 권한만으로 정할 수 없음을 보여 준다.^[raw/articles/2026-12-09-newsletter-site-digest.md]^[raw/articles/2026-12-10-newsletter-site-digest.md] 복구가 어려운 거래·대외 행위는 사용자 승인을 받더라도, 위임 범위와 실행 기록을 사후 감사할 수 있어야 한다.
 
 ## 실무 결론
 
