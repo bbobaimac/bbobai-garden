@@ -6,7 +6,7 @@ tags:
   - llm-wiki
   - knowledge-management
 created: 2026-06-21
-updated: 2026-12-08
+updated: 2026-12-09
 draft: false
 ---
 
@@ -76,6 +76,7 @@ Quartz + GitHub Pages로 공개
 - `raw/articles/2026-12-06-newsletter-site-digest.md` — 2026-12-06 뉴스레터 6건·관심 사이트 새 글 다이제스트
 - `raw/articles/2026-12-07-newsletter-site-digest.md` — 2026-12-07 뉴스레터 14건·관심 사이트 새 글 26건 다이제스트
 - `raw/articles/2026-12-08-newsletter-site-digest.md` — 2026-12-08 뉴스레터 11건·관심 사이트 새 글 23건 다이제스트
+- `raw/articles/2026-12-09-newsletter-site-digest.md` — 2026-12-09 뉴스레터 19건·관심 사이트 새 글 27건 다이제스트
 
 ## Entities
 
