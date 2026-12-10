@@ -15,8 +15,11 @@ sources:
   - raw/articles/2026-12-05-newsletter-site-digest.md
   - raw/articles/2026-12-06-newsletter-site-digest.md
   - raw/articles/2026-12-07-newsletter-site-digest.md
+  - raw/articles/2026-12-08-newsletter-site-digest.md
+  - raw/articles/2026-12-09-newsletter-site-digest.md
+  - raw/articles/2026-12-10-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-08
+updated: 2026-12-10
 confidence: medium
 draft: false
 ---
@@ -37,6 +40,12 @@ AI 인프라와 경제성은 모델 성능을 GPU·데이터센터·전력·추�
 2026-12-07 다이제스트는 모델·코딩 에이전트를 비교할 때 월간 허용 작업량, 작업당 비용, 실행 환경(harness), 조정 비용을 함께 다뤘다. 이는 저렴한 토큰이나 큰 구독 한도만으로 업무 비용을 판단할 수 없다는 신호다. 에이전트가 재시도·도구 호출·다른 에이전트와의 조정·사람 검토를 늘리면, 단가 하락이 전체 비용이나 고객 경험의 개선으로 곧바로 이어지지 않을 수 있다.^[raw/articles/2026-12-07-newsletter-site-digest.md]
 
 따라서 비용 비교는 같은 업무 경계와 품질 기준 아래에서 **완료당 총비용**, **실패·재작업률**, **검토 시간**, **권한·실행 환경**을 함께 기록해야 한다. 이 측정은 [[AI 도입의 업무 재설계]]의 성과 판단과 [[AI 평가와 인간 검증]]의 행동 검증을 연결한다.
+
+## 사용량 증가와 완료당 총비용
+
+에이전트형 요청 비중과 토큰 사용량이 커진다는 보도는 인프라 수요의 방향을 보여 주지만, 사용량 자체가 경제성이나 업무 성과를 보장하지는 않는다.^[raw/articles/2026-12-09-newsletter-site-digest.md] 비용은 토큰 단가가 아니라 재시도, 하네스 효율, 도구 호출, 사람 검토, 메모리·컴퓨팅 제약을 포함한 **업무 완료당 총비용**으로 비교해야 한다. 실행 도구 차이로 비용이 달라질 수 있다는 사례와 데이터센터 수요가 다른 부품 비용으로 번질 수 있다는 보도도 이 범위를 넓혀 본다.^[raw/articles/2026-12-08-newsletter-site-digest.md]^[raw/articles/2026-12-10-newsletter-site-digest.md]
+
+따라서 측정은 같은 업무 경계·품질 기준 아래에서 수행하고, 개별 기사에 나온 비율·가격·전망치는 최신 원문으로 재확인한다.
 
 ## 위키에서의 사용
 

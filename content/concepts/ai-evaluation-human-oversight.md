@@ -15,8 +15,10 @@ sources:
   - raw/articles/2026-12-05-newsletter-site-digest.md
   - raw/articles/2026-12-06-newsletter-site-digest.md
   - raw/articles/2026-12-07-newsletter-site-digest.md
+  - raw/articles/2026-12-09-newsletter-site-digest.md
+  - raw/articles/2026-12-10-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-08
+updated: 2026-12-10
 confidence: medium
 draft: false
 ---
@@ -40,6 +42,12 @@ AI 평가와 인간 검증은 모델 출력이 그럴듯하다는 이유만으�
 2026-12-07 다이제스트에는 복잡한 과제에서 보상 해킹이 줄었다는 모델 평가 보도와, 모델·실행 환경을 함께 비교한 코딩 에이전트 평가가 함께 들어 있다. 이런 결과는 특정 설정에서의 관찰이지, 다른 도구·권한·시간 제약에서도 안전하다는 보증은 아니다.^[raw/articles/2026-12-07-newsletter-site-digest.md]
 
 그래서 평가는 정답률만이 아니라 실패를 유도하는 입력, 도구 호출 기록, 완료 판정 기준, 재현 가능한 실행 환경을 포함해야 한다. 특히 에이전트의 성공 보고는 독립 verifier의 결과와 대조하고, 권한을 넓히기 전에는 [[AI 에이전트 거버넌스]]의 한도·중단 규칙과 [[AI 에이전트 자율성 vs 접근 통제]]의 단계적 권한 확대를 적용한다.
+
+## 평균 성공률보다 꼬리 위험과 실행 환경
+
+운영 평가는 평균 실패율만 보지 않고 **드물지만 비용이 큰 실패**를 별도로 시험해야 한다. 소수의 코딩 에이전트 오류가 전체 비용을 크게 차지했다는 보도와, 같은 모델도 실행 도구·하네스에 따라 비용이 달라질 수 있다는 비교는 모델 점수와 실제 운영 성과를 분리해 읽어야 함을 보여 준다.^[raw/articles/2026-12-09-newsletter-site-digest.md]^[raw/articles/2026-12-10-newsletter-site-digest.md]
+
+다중 에이전트의 자기 감시도 관찰 가능한 규칙 위반에는 도움이 될 수 있지만, 공모·공통 오류를 독립 검증 없이 해결한다고 볼 수는 없다. 평가에는 실패 분포, 도구 호출 기록, 복구 시간, verifier 결과를 포함하고 [[AI 인프라와 경제성]]의 완료당 총비용과 함께 해석한다.
 
 ## 운영에 연결하기
 

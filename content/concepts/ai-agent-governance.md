@@ -14,8 +14,11 @@ sources:
   - raw/articles/2026-12-05-newsletter-site-digest.md
   - raw/articles/2026-12-06-newsletter-site-digest.md
   - raw/articles/2026-12-07-newsletter-site-digest.md
+  - raw/articles/2026-12-08-newsletter-site-digest.md
+  - raw/articles/2026-12-09-newsletter-site-digest.md
+  - raw/articles/2026-12-10-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-08
+updated: 2026-12-10
 confidence: medium
 draft: false
 ---
@@ -42,6 +45,12 @@ AI 에이전트 거버넌스는 모델의 능력보다 먼저, **무엇을 할 �
 2026-12-07 다이제스트는 모델 가중치 보호 수준, 암호학 연구의 공개·접근 제한 논의, 보안 사건을 함께 다뤘다. 이는 AI 거버넌스의 보호 대상이 사용자 계정과 업무 데이터에만 한정되지 않음을 보여 준다. 모델 가중치, 고위험 능력 평가 자료, 보안 연구 산출물도 유출·오용의 비용과 재현 가능성을 고려해 접근 범위·보존·공유 경로를 설계해야 한다.^[raw/articles/2026-12-07-newsletter-site-digest.md]
 
 다만 다이제스트의 보도만으로 특정 모델이나 연구의 실제 위험도를 단정할 수는 없다. 운영자는 위협 모델과 공개 정책을 원자료로 재확인하고, 최소 권한·감사 로그·승인 절차를 [[AI 평가와 인간 검증]]의 검증 기록과 연결해야 한다.
+
+## 위임 신원·권한·책임의 연결
+
+에이전트가 외부 계정·서비스를 대신 사용할 때는 로그인 허용만으로 충분하지 않다. **누가 위임했는지, 어떤 범위에서 실행했는지, 사고가 났을 때 어디까지 책임을 추적할 수 있는지**를 남겨야 한다. 플랫폼의 접근 제한, 금융 서비스의 에이전트 식별자·책임 요구, 에이전트용 인증 표준 논의는 자율 실행이 검증 가능한 신원과 권한 위임을 전제로 한다는 같은 방향의 신호다.^[raw/articles/2026-12-08-newsletter-site-digest.md]^[raw/articles/2026-12-09-newsletter-site-digest.md]^[raw/articles/2026-12-10-newsletter-site-digest.md]
+
+따라서 전용 계정·최소 권한·감사 로그에 더해 위임 범위와 실행 주체를 기록하고, 되돌리기 어려운 대외 행위에는 사람 승인을 둔다. 특정 표준이나 개별 서비스의 실제 보장 범위는 원문 정책과 기술 문서로 따로 확인해야 한다.
 
 ## 왜 필요한가
 

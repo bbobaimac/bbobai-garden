@@ -13,8 +13,10 @@ sources:
   - raw/articles/2026-12-03-newsletter-site-digest.md
   - raw/articles/2026-12-05-newsletter-site-digest.md
   - raw/articles/2026-12-06-newsletter-site-digest.md
+  - raw/articles/2026-12-08-newsletter-site-digest.md
+  - raw/articles/2026-12-09-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-10
 confidence: medium
 draft: false
 ---
@@ -29,6 +31,12 @@ AI 신뢰·출처·콘텐츠 진정성은 AI가 만든 내용인지, 무엇을 �
 - AI가 생성한 문장과 사람이 확인한 사실을 한 문장 안에서 혼합하지 않는다.
 - 높은 파급력이 있는 주장에는 복수의 독립 출처 또는 원자료 확인을 요구한다.
 - 페이지 업데이트 시 [[SCHEMA]]처럼 source link와 confidence를 보존한다.
+
+## 표시·유통·학습 정책을 분리해 기록하기
+
+AI 콘텐츠의 신뢰는 생성 여부만 표시해서 확보되지 않는다. 사람의 창작 참여, 학습 데이터 정책, 유통·추천 기준, 검증 범위를 분리해 밝혀야 한다. 인간 창작 참여 배지, 생성 음원의 표시 누락·삭제, 학습 정책에 대한 판매자 반발 사례는 콘텐츠 진정성이 기술적 판별 하나가 아니라 플랫폼의 표시와 유통 정책 문제이기도 함을 보여 준다.^[raw/articles/2026-12-08-newsletter-site-digest.md]^[raw/articles/2026-12-09-newsletter-site-digest.md]
+
+위키에서는 AI 보조·생성 여부와 사람이 확인한 근거를 섞지 않으며, 불확실한 출처 판정은 확정 사실처럼 기록하지 않는다.
 
 ## 왜 위키에 중요한가
 
