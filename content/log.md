@@ -90,6 +90,12 @@ draft: false
 - Updated `concepts/ai-agent-governance.md`: 모델 가중치·고위험 평가 자료·보안 연구 산출물의 접근·보존·공유 경계 원칙 추가.
 - Updated `index.md`의 12월 다이제스트 읽기 경로. 기사별 페이지, 교육용 3D 제작, 일회성 제품·시장·정책 보도는 지속적 지식 구조에 충분히 반복되지 않아 raw에만 보존.
 
+## [2026-12-08] ingest | 2026-12-08 뉴스레터·관심 사이트 다이제스트
+- Added `raw/articles/2026-12-08-newsletter-site-digest.md`.
+- Scope: 구독형 뉴스레터·정보성 메일 11건과 관심 사이트 7곳(AI타임스, AI매터스, TechRadar, 디지털투데이, 세컨드브러시, 이오플라, 용데브)의 새 글 23건. 제목·출처·1~2줄 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외.
+- Updated `index.md` Raw sources list and last-updated date.
+- 본문-only `sha256` 기록. Layer-2(entities/concepts/comparisons/queries)는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(생성 AI 검색 최적화(GEO), AI 에이전트 팀 운영, AI 생성 음원 표시 규제)를 검토.
+
 ## [2026-12-08] lint | Legacy raw SHA-256 normalization
 - Verified all raw Markdown files against the `body-only sha256` rule in `SCHEMA.md`.
 - Corrected only the `sha256` frontmatter metadata for four legacy raw sources: `hpd-loop-engineering.md`, `karpathy-llm-wiki.md`, `peter-yang-advisor-skill.md`, and `peter-yang-fable-worthy-work.md`.
@@ -98,6 +104,12 @@ draft: false
 ## [2026-12-09] lint | Layer-2 wikilink repair
 - Updated `concepts/loop-engineering.md` to point its source mention at the existing `raw/articles/hpd-loop-engineering.md` page slug.
 - Updated `index.md` date; raw sources were not modified.
+
+## [2026-12-09] ingest | 2026-12-09 뉴스레터·관심 사이트 다이제스트
+- Added `raw/articles/2026-12-09-newsletter-site-digest.md`.
+- Scope: 구독형 뉴스레터·정보성 메일 19건과 관심 사이트 9곳(AI타임스, AI매터스, 디지털투데이, TechRadar, 세컨드브러시, 트렌디움 AI, 이오플라, flex AX Hub, 용데브)의 새 글 27건. 제목·출처·1~2줄 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외.
+- Updated `index.md` Raw sources list and last-updated date.
+- 본문-only `sha256` 기록. Layer-2(entities/concepts/comparisons/queries)는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(에이전트 오류 비용의 꼬리 위험, AI 에이전트 자율 관리와 퇴출 규칙, AI 생성 이미지 편집 도구)를 검토.
 
 ## [2026-12-10] ingest | 2026-12-10 뉴스레터·관심 사이트 다이제스트
 - Added `raw/articles/2026-12-10-newsletter-site-digest.md`.
