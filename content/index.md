@@ -6,7 +6,7 @@ tags:
   - llm-wiki
   - knowledge-management
 created: 2026-06-21
-updated: 2026-12-08
+updated: 2026-12-10
 draft: false
 ---
 
@@ -26,7 +26,7 @@ Quartz + GitHub Pages로 공개
 
 운영 원칙은 [[SCHEMA]]에 있습니다. 이 구조는 Andrej Karpathy의 [[LLM Wiki]] 패턴을 이 repo에 맞게 적용한 것입니다.
 
-> Last updated: 2026-12-09 | Total wiki pages: 19
+> Last updated: 2026-12-10 | Total wiki pages: 19
 
 ## Start here
 
@@ -75,6 +75,7 @@ Quartz + GitHub Pages로 공개
 - `raw/articles/2026-12-05-newsletter-site-digest.md` — 2026-12-05 뉴스레터 3건·관심 사이트 새 글 22건 다이제스트
 - `raw/articles/2026-12-06-newsletter-site-digest.md` — 2026-12-06 뉴스레터 6건·관심 사이트 새 글 다이제스트
 - `raw/articles/2026-12-07-newsletter-site-digest.md` — 2026-12-07 뉴스레터 14건·관심 사이트 새 글 26건 다이제스트
+- `raw/articles/2026-12-10-newsletter-site-digest.md` — 2026-12-10 뉴스레터 17건·관심 사이트 새 글 31건 다이제스트
 
 ## Entities
 
