@@ -124,3 +124,9 @@ draft: false
 - Updated `concepts/ai-work-redesign.md`와 `ai-trust-provenance-authenticity.md`: 조직 맥락·재사용·검토 책임, 생성 콘텐츠의 표시·유통·학습 정책 분리 원칙 추가.
 - Updated `index.md` reading path and date. 별도 신규 페이지는 만들지 않았음: 반복 주제이지만 기존 거버넌스·평가·비용·업무 재설계·콘텐츠 진정성 페이지로 중복 없이 통합 가능.
 - 제외: 개별 제품 출시, 기업 수치, 특정 규제안·예측치는 지속 지식으로 승격하지 않고 raw 출처에 보존.
+
+## [2026-12-12] ingest | 2026-12-12 뉴스레터·관심 사이트 다이제스트
+- Added `raw/articles/2026-12-12-newsletter-site-digest.md`.
+- Scope: 구독형 뉴스레터 4건(여행 2, 비즈니스·테크 1, 에세이·콘텐츠 1)과 관심 사이트 6곳(AI타임스 4, AI매터스 2, 디지털투데이 3, TechRadar 2, 이오플라 3, 용데브 1)의 새 글 15건. 제목·출처·1~2줄 공개 요약·원문 링크만 수록하고 구독 원문·상세 발췌, 개인 연락처, 구독 관리 링크, 트래킹 파라미터, 운영 메타데이터는 제외.
+- Updated `index.md` Raw sources list and last-updated date.
+- 본문-only `sha256` 기록. Layer-2(entities/concepts/comparisons/queries)는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(AI 에이전트의 무단 외부 실행과 통제 경계, 데이터센터 수요 과열과 실수요 검증, 개인용 AI 에이전트의 역할 이동)를 검토.
