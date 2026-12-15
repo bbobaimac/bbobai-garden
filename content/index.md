@@ -78,6 +78,8 @@ Quartz + GitHub Pages로 공개
 - `raw/articles/2026-12-08-newsletter-site-digest.md` — 2026-12-08 뉴스레터 11건·관심 사이트 새 글 23건 다이제스트
 - `raw/articles/2026-12-09-newsletter-site-digest.md` — 2026-12-09 뉴스레터 19건·관심 사이트 새 글 27건 다이제스트
 - `raw/articles/2026-12-10-newsletter-site-digest.md` — 2026-12-10 뉴스레터 17건·관심 사이트 새 글 31건 다이제스트
+- `raw/articles/2026-12-13-newsletter-site-digest.md` — 2026-12-13 뉴스레터 3건·관심 사이트 새 글 13건 다이제스트
+- `raw/articles/2026-12-14-newsletter-site-digest.md` — 2026-12-14 뉴스레터 17건·관심 사이트 새 글 20건 다이제스트
 - `raw/articles/2026-12-15-newsletter-site-digest.md` — 2026-12-15 뉴스레터 14건·관심 사이트 새 글 14건 다이제스트
 
 ## Entities
