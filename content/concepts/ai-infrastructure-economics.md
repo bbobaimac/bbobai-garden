@@ -18,8 +18,10 @@ sources:
   - raw/articles/2026-12-08-newsletter-site-digest.md
   - raw/articles/2026-12-09-newsletter-site-digest.md
   - raw/articles/2026-12-10-newsletter-site-digest.md
+  - raw/articles/2026-12-14-newsletter-site-digest.md
+  - raw/articles/2026-12-15-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-10
+updated: 2026-12-16
 confidence: medium
 draft: false
 ---
@@ -46,6 +48,12 @@ AI 인프라와 경제성은 모델 성능을 GPU·데이터센터·전력·추�
 에이전트형 요청 비중과 토큰 사용량이 커진다는 보도는 인프라 수요의 방향을 보여 주지만, 사용량 자체가 경제성이나 업무 성과를 보장하지는 않는다.^[raw/articles/2026-12-09-newsletter-site-digest.md] 비용은 토큰 단가가 아니라 재시도, 하네스 효율, 도구 호출, 사람 검토, 메모리·컴퓨팅 제약을 포함한 **업무 완료당 총비용**으로 비교해야 한다. 실행 도구 차이로 비용이 달라질 수 있다는 사례와 데이터센터 수요가 다른 부품 비용으로 번질 수 있다는 보도도 이 범위를 넓혀 본다.^[raw/articles/2026-12-08-newsletter-site-digest.md]^[raw/articles/2026-12-10-newsletter-site-digest.md]
 
 따라서 측정은 같은 업무 경계·품질 기준 아래에서 수행하고, 개별 기사에 나온 비율·가격·전망치는 최신 원문으로 재확인한다.
+
+## 투자 발표와 실행 가능성을 분리하기
+
+대형 데이터센터 계약이나 AI 서비스의 성장 전망은 수요 신호가 될 수 있지만, 자금 조달·공사·전력·공급망이 실제로 뒷받침되는지는 별도의 질문이다. 인프라 계획을 읽을 때는 발표된 계약 규모가 아니라 자본 조달, 일정, 실행 주체의 책임, 대체 조달 경로와 지연 비용을 분리해 확인한다.^[raw/articles/2026-12-14-newsletter-site-digest.md]
+
+개인용 에이전트의 무료 배포나 결제 연동도 사용 편의만으로 지속 가능성을 판단할 수 없다. 모델 호출·외부 연동·고객 지원·보안 통제 비용과, 실제 반복 사용 및 완료 품질을 함께 보아야 하며 [[AI 도입의 업무 재설계]]의 업무 성과와 연결해 해석한다.^[raw/articles/2026-12-15-newsletter-site-digest.md]
 
 ## 위키에서의 사용
 

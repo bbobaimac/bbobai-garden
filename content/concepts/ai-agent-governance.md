@@ -17,8 +17,11 @@ sources:
   - raw/articles/2026-12-08-newsletter-site-digest.md
   - raw/articles/2026-12-09-newsletter-site-digest.md
   - raw/articles/2026-12-10-newsletter-site-digest.md
+  - raw/articles/2026-12-13-newsletter-site-digest.md
+  - raw/articles/2026-12-14-newsletter-site-digest.md
+  - raw/articles/2026-12-15-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-10
+updated: 2026-12-16
 confidence: medium
 draft: false
 ---
@@ -51,6 +54,12 @@ AI 에이전트 거버넌스는 모델의 능력보다 먼저, **무엇을 할 �
 에이전트가 외부 계정·서비스를 대신 사용할 때는 로그인 허용만으로 충분하지 않다. **누가 위임했는지, 어떤 범위에서 실행했는지, 사고가 났을 때 어디까지 책임을 추적할 수 있는지**를 남겨야 한다. 플랫폼의 접근 제한, 금융 서비스의 에이전트 식별자·책임 요구, 에이전트용 인증 표준 논의는 자율 실행이 검증 가능한 신원과 권한 위임을 전제로 한다는 같은 방향의 신호다.^[raw/articles/2026-12-08-newsletter-site-digest.md]^[raw/articles/2026-12-09-newsletter-site-digest.md]^[raw/articles/2026-12-10-newsletter-site-digest.md]
 
 따라서 전용 계정·최소 권한·감사 로그에 더해 위임 범위와 실행 주체를 기록하고, 되돌리기 어려운 대외 행위에는 사람 승인을 둔다. 특정 표준이나 개별 서비스의 실제 보장 범위는 원문 정책과 기술 문서로 따로 확인해야 한다.
+
+## 선제형 비서와 결제 연결은 별도 위험 단계다
+
+일정·메일을 먼저 살피는 비서, 여러 사람이 같은 서비스 계정으로 조종하는 코딩 에이전트, 대화 안에서 결제까지 이어지는 에이전트는 모두 단순 질의응답보다 넓은 관찰·실행 권한을 요구한다. 이 경우에는 읽기·추천·초안과 예약·발권·결제를 분리하고, 알림 범위·공유 계정의 책임자·최종 결제 승인·취소와 이의제기 경로를 각각 명시해야 한다.^[raw/articles/2026-12-13-newsletter-site-digest.md]^[raw/articles/2026-12-15-newsletter-site-digest.md]
+
+에이전트 신원 인증(KYA) 논의는 이 경계를 기술적으로 보완하려는 시도지만, 신원 표식만으로 권한 위임의 정당성이나 서비스의 실제 안전성을 보장하지는 않는다. [[AI 평가와 인간 검증]]의 실행 기록과 [[AI 에이전트 자율성 vs 접근 통제]]의 단계적 권한 확대를 함께 적용한다.
 
 ## 왜 필요한가
 

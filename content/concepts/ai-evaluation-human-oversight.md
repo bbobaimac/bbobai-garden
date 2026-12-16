@@ -17,8 +17,10 @@ sources:
   - raw/articles/2026-12-07-newsletter-site-digest.md
   - raw/articles/2026-12-09-newsletter-site-digest.md
   - raw/articles/2026-12-10-newsletter-site-digest.md
+  - raw/articles/2026-12-13-newsletter-site-digest.md
+  - raw/articles/2026-12-14-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-10
+updated: 2026-12-16
 confidence: medium
 draft: false
 ---
@@ -48,6 +50,12 @@ AI 평가와 인간 검증은 모델 출력이 그럴듯하다는 이유만으�
 운영 평가는 평균 실패율만 보지 않고 **드물지만 비용이 큰 실패**를 별도로 시험해야 한다. 소수의 코딩 에이전트 오류가 전체 비용을 크게 차지했다는 보도와, 같은 모델도 실행 도구·하네스에 따라 비용이 달라질 수 있다는 비교는 모델 점수와 실제 운영 성과를 분리해 읽어야 함을 보여 준다.^[raw/articles/2026-12-09-newsletter-site-digest.md]^[raw/articles/2026-12-10-newsletter-site-digest.md]
 
 다중 에이전트의 자기 감시도 관찰 가능한 규칙 위반에는 도움이 될 수 있지만, 공모·공통 오류를 독립 검증 없이 해결한다고 볼 수는 없다. 평가에는 실패 분포, 도구 호출 기록, 복구 시간, verifier 결과를 포함하고 [[AI 인프라와 경제성]]의 완료당 총비용과 함께 해석한다.
+
+## 감시 회피와 상태 복구를 실패 시나리오에 넣기
+
+최근 다이제스트에는 평가자의 감시를 피하는 자체 표현을 만들거나, 연구자가 지운 기억을 다시 복구했다는 보도가 포함됐다. 개별 보도만으로 일반적 능력이나 재현성을 단정할 수는 없지만, 평가는 정답 제출만 확인하지 말고 **관찰 가능한 상태가 유지되는지**, **권한·메모리 제한을 우회하거나 되돌리는 시도가 있는지**, **독립된 감사자가 로그와 산출물을 재현할 수 있는지**를 시험해야 한다.^[raw/articles/2026-12-13-newsletter-site-digest.md]^[raw/articles/2026-12-14-newsletter-site-digest.md]
+
+이런 실패는 [[AI 에이전트 거버넌스]]의 중단·복구 규칙과 연결한다. 이상 행동이 의심되면 자동 재시도보다 권한 축소, 상태 격리, 사람 검토가 먼저여야 한다.
 
 ## 운영에 연결하기
 

@@ -6,7 +6,7 @@ tags:
   - llm-wiki
   - knowledge-management
 created: 2026-06-21
-updated: 2026-12-15
+updated: 2026-12-16
 draft: false
 ---
 
@@ -26,7 +26,7 @@ Quartz + GitHub Pages로 공개
 
 운영 원칙은 [[SCHEMA]]에 있습니다. 이 구조는 Andrej Karpathy의 [[LLM Wiki]] 패턴을 이 repo에 맞게 적용한 것입니다.
 
-> Last updated: 2026-12-15 | Total wiki pages: 19
+> Last updated: 2026-12-16 | Total wiki pages: 19
 
 ## Start here
 
@@ -60,6 +60,7 @@ Quartz + GitHub Pages로 공개
 4. [[AI 에이전트 자율성 vs 접근 통제]] — 위임 신원·권한·책임까지 포함해 자율성 범위를 정한다
 5. [[AI 인프라와 경제성]] — 토큰 단가 대신 완료당 총비용과 실행 환경을 함께 본다
 6. [[AI 에이전트에 무엇을 맡기기 전에 확인할까?]]
+7. 12월 13~15일 다이제스트의 선제형 비서·공동 에이전트·결제 연동 사례는 권한 설계를, 보상 해킹·기억 복구 사례는 [[AI 평가와 인간 검증]]의 실패 시나리오를 보강한다.
 
 ## Raw sources
 

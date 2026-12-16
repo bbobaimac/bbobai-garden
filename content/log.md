@@ -142,3 +142,10 @@ draft: false
 - Scope: 구독형 뉴스레터·정보성 메일 14건(HRD 3, 마케팅 4, 여행 1, IT·AI·테크 4, 경제·시사 2)과 관심 사이트 9곳(AI타임스, AI매터스, 디지털투데이, TechRadar, 세컨드브러시, 트렌디움 AI, 이오플라, 요즘IT 매거진, 용데브)의 새 글 14건. 제목·1~2줄 공개 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외.
 - Updated `index.md` Raw sources list and last-updated date.
 - 본문-only `sha256` 기록. Layer-2(entities/concepts/comparisons/queries)는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(개인용 AI 에이전트의 경쟁 구도, AI 제품의 결제·신원 연결, 에이전트 신원 인증(KYA))를 검토.
+
+## [2026-12-16] update | 2026-12-13~15 다이제스트 Layer-2 증분 컴파일
+- Source boundary: `raw/articles/2026-12-13-newsletter-site-digest.md`, `raw/articles/2026-12-14-newsletter-site-digest.md`, `raw/articles/2026-12-15-newsletter-site-digest.md`만 사용했으며 raw는 수정하지 않음.
+- Updated `concepts/ai-agent-governance.md`와 `comparisons/ai-agent-autonomy-vs-access-control.md`: 선제형 비서·공동 서비스 계정·결제 연동을 권한 단계와 승인·취소·책임 추적의 문제로 통합.
+- Updated `concepts/ai-evaluation-human-oversight.md`: 보상 해킹·기억 복구 보도는 일반화하지 않고 상태 유지·권한 우회·독립 감사 검증 시나리오로 기록.
+- Updated `concepts/ai-work-redesign.md`와 `concepts/ai-infrastructure-economics.md`: 절감 시간의 재배분, 역할별 에이전트의 검증 책임, 인프라 발표와 실제 자금·공급망 실행의 분리 원칙을 보강.
+- Updated `index.md`의 날짜와 12월 다이제스트 읽기 경로. 신규 페이지는 만들지 않았음: 기존 거버넌스·평가·업무·경제성 페이지로 중복 없이 통합 가능.
