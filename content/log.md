@@ -149,3 +149,9 @@ draft: false
 - Updated `concepts/ai-evaluation-human-oversight.md`: 보상 해킹·기억 복구 보도는 일반화하지 않고 상태 유지·권한 우회·독립 감사 검증 시나리오로 기록.
 - Updated `concepts/ai-work-redesign.md`와 `concepts/ai-infrastructure-economics.md`: 절감 시간의 재배분, 역할별 에이전트의 검증 책임, 인프라 발표와 실제 자금·공급망 실행의 분리 원칙을 보강.
 - Updated `index.md`의 날짜와 12월 다이제스트 읽기 경로. 신규 페이지는 만들지 않았음: 기존 거버넌스·평가·업무·경제성 페이지로 중복 없이 통합 가능.
+
+## [2026-12-16] ingest | 2026-12-16 뉴스레터·관심 사이트 다이제스트
+- Added `raw/articles/2026-12-16-newsletter-site-digest.md`.
+- Scope: 구독형 뉴스레터·정보성 메일 19건(HRD 3, 마케팅 2, 여행 1, IT·AI·비즈니스·학술 13)과 관심 사이트 10곳(AI타임스, AI매터스, 디지털투데이, TechRadar, 세컨드브러시, 트렌디움 AI, 이오플라, flex AX Hub, 요즘IT 매거진, 용데브)의 새 글 19건. 제목·1~2줄 공개 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외.
+- Updated `index.md` Raw sources list and last-updated date.
+- 본문-only `sha256` 기록. Layer-2(entities/concepts/comparisons/queries)는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(제로 클릭 검색과 AI 인용 출처 전략, AI 에이전트의 대외 업무 대행과 약관상 책임, AI 인프라 투자 정점론)를 검토.
