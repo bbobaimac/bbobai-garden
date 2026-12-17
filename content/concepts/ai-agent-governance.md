@@ -21,7 +21,7 @@ sources:
   - raw/articles/2026-12-14-newsletter-site-digest.md
   - raw/articles/2026-12-15-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-16
+updated: 2026-12-17
 confidence: medium
 draft: false
 ---
@@ -69,5 +69,6 @@ AI 에이전트 거버넌스는 모델의 능력보다 먼저, **무엇을 할 �
 
 - [[AI 평가와 인간 검증]]
 - [[AI 도입의 업무 재설계]]
+- [[AI 에이전트에 무엇을 맡기기 전에 확인할까?]]
 - [[Anthropic]]
 - [[OpenAI]]

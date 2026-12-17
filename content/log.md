@@ -149,3 +149,9 @@ draft: false
 - Updated `concepts/ai-evaluation-human-oversight.md`: 보상 해킹·기억 복구 보도는 일반화하지 않고 상태 유지·권한 우회·독립 감사 검증 시나리오로 기록.
 - Updated `concepts/ai-work-redesign.md`와 `concepts/ai-infrastructure-economics.md`: 절감 시간의 재배분, 역할별 에이전트의 검증 책임, 인프라 발표와 실제 자금·공급망 실행의 분리 원칙을 보강.
 - Updated `index.md`의 날짜와 12월 다이제스트 읽기 경로. 신규 페이지는 만들지 않았음: 기존 거버넌스·평가·업무·경제성 페이지로 중복 없이 통합 가능.
+
+## [2026-12-17] lint | 위키 링크 및 탐색성 보수
+- 대상 raw 18개와 Layer-2 페이지 19개의 본문-only SHA-256, frontmatter, source 경로, 태그를 점검했다. raw 본문은 수정하지 않았다.
+- Updated `concepts/loop-engineering.md`: raw source wikilink를 실제 경로 `raw/articles/hpd-loop-engineering`로 정정했다.
+- Updated `concepts/ai-agent-governance.md`: 보존형 위임 점검 query로의 backlink를 추가해 orphan를 해소했다.
+- Updated `index.md`: 갱신일을 반영했다.
