@@ -155,3 +155,9 @@ draft: false
 - Updated `concepts/loop-engineering.md`: raw source wikilink를 실제 경로 `raw/articles/hpd-loop-engineering`로 정정했다.
 - Updated `concepts/ai-agent-governance.md`: 보존형 위임 점검 query로의 backlink를 추가해 orphan를 해소했다.
 - Updated `index.md`: 갱신일을 반영했다.
+
+## [2026-12-17] ingest | 2026-12-17 뉴스레터·관심 사이트 다이제스트
+- Added `raw/articles/2026-12-17-newsletter-site-digest.md`.
+- Scope: 구독형 뉴스레터·정보성 메일 19건(HRD 5, 마케팅 1, 여행 2, IT·AI·비즈니스·디자인 11)과 관심 사이트 9곳(AI타임스, AI매터스, TechRadar, 디지털투데이, 세컨드브러시, 트렌디움 AI, 이오플라, 요즘IT 매거진, 용데브)의 새 글 16건. 제목·1~2줄 공개 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외.
+- Updated `index.md` Raw sources list and last-updated date.
+- 본문-only `sha256` 기록. Layer-2(entities/concepts/comparisons/queries)는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(생성형 AI 트래픽의 웹 점유와 인용 경쟁, 음성·전이중 인터페이스로 옮겨가는 에이전트 협업, AI 기능을 끄는 선택권)를 검토.
