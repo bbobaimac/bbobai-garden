@@ -19,8 +19,13 @@ sources:
   - raw/articles/2026-12-13-newsletter-site-digest.md
   - raw/articles/2026-12-14-newsletter-site-digest.md
   - raw/articles/2026-12-15-newsletter-site-digest.md
+  - raw/articles/2026-12-16-newsletter-site-digest.md
+  - raw/articles/2026-12-18-newsletter-site-digest.md
+  - raw/articles/2026-12-19-newsletter-site-digest.md
+  - raw/articles/2026-12-21-newsletter-site-digest.md
+  - raw/articles/2026-12-22-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-16
+updated: 2026-12-23
 confidence: medium
 draft: false
 ---
@@ -53,6 +58,12 @@ AI 도입 효과는 개인의 사용 횟수보다 **업무 맥락·권한·공�
 AI가 아낀 시간이 추가 업무로 즉시 재투입되면 총 근로시간이나 보상이 그대로일 수 있다는 관찰은, 생산성 지표가 곧바로 사람의 여유나 성과 개선을 뜻하지 않음을 보여 준다. 업무 재설계에서는 자동화로 줄인 시간을 새 업무량의 기준선으로 삼기 전에 품질 검토, 학습, 휴식, 더 높은 판단 업무 중 어디에 배분할지 합의해야 한다.^[raw/articles/2026-12-13-newsletter-site-digest.md]
 
 또한 역할별 봇·서브에이전트를 늘릴 때는 도구 연결 자체보다 문제 정의·최종 검증·재사용 가능한 산출물의 책임자를 남겨야 한다. 이는 [[AI 에이전트 거버넌스]]의 권한 설계와 [[AI 인프라와 경제성]]의 완료당 총비용 측정이 필요한 이유다.^[raw/articles/2026-12-14-newsletter-site-digest.md]^[raw/articles/2026-12-15-newsletter-site-digest.md]
+
+## 자동화 전에 업무의 기준 데이터를 정리하기
+
+AI를 먼저 붙이는 대신, 시스템·데이터·판단 기준을 먼저 정비한 조직 사례와 기업 AI가 역할·관계의 최신 맥락을 놓친다는 사례는 같은 교훈을 준다. 자동화는 업무 흐름과 데이터 정의를 대신 만들어 주지 않는다.^[raw/articles/2026-12-16-newsletter-site-digest.md]^[raw/articles/2026-12-21-newsletter-site-digest.md]
+
+도입 순서는 `반복 업무와 예외를 관찰 → 입력 데이터와 책임자를 정리 → 작은 범위에서 보조 실행 → 독립 검증 → 재사용 가능한 절차로 확대`가 된다. 이때 사람의 사고를 통째로 대체하는 것이 아니라, 설명·검토·예외 판단을 유지하도록 역할을 나누어야 한다. AI 의존이 학습과 오류 발견 능력을 약화시킬 수 있다는 관찰도 이 단계에서 직접 수행할 판단과 AI 보조 판단을 분리할 이유가 된다.^[raw/articles/2026-12-18-newsletter-site-digest.md]
 
 ## Related
 

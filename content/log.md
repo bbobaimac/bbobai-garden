@@ -155,3 +155,12 @@ draft: false
 - Updated `concepts/loop-engineering.md`: raw source wikilink를 실제 경로 `raw/articles/hpd-loop-engineering`로 정정했다.
 - Updated `concepts/ai-agent-governance.md`: 보존형 위임 점검 query로의 backlink를 추가해 orphan를 해소했다.
 - Updated `index.md`: 갱신일을 반영했다.
+
+## [2026-12-23] ingest | 2026-12-11~12, 12-16~22 뉴스레터·관심 사이트 다이제스트
+- Added raw digests: `raw/articles/2026-12-11-newsletter-site-digest.md`, `2026-12-12-…`, `2026-12-16-…`, `2026-12-17-…`, `2026-12-18-…`, `2026-12-19-…`, `2026-12-20-…`, `2026-12-21-…`, `2026-12-22-newsletter-site-digest.md`.
+- Scope: 공개 가능한 제목·출처·짧은 요약·원문 URL만 보존한 뉴스레터 및 관심 사이트 다이제스트. 개인정보·수신자 주소·구독 관리 링크·추적 파라미터는 포함하지 않는다.
+
+## [2026-12-23] update | 2026-12-11~12, 12-16~22 다이제스트 Layer-2 증분 컴파일
+- Updated `concepts/ai-agent-governance.md`, `ai-evaluation-human-oversight.md`, `ai-work-redesign.md`, `ai-infrastructure-economics.md`, and `comparisons/ai-agent-autonomy-vs-access-control.md`.
+- Synthesized recurring themes: 대리 실행의 권한·승인·취소 경계, 완료 보고 대신 외부 상태 검증, 자동화 전 데이터·책임 정비, 사용량과 검증된 ROI의 분리, 신뢰되지 않은 입력을 실행 명령과 분리하는 원칙.
+- Updated `index.md` catalog, reading path, and date. 기존 페이지로 중복 없이 통합 가능한 반복 주제라 신규 Layer-2 페이지는 만들지 않았다. 시점 의존적인 제품·시장·수치 주장은 raw source에 보존하며 원문 재확인이 필요하다.

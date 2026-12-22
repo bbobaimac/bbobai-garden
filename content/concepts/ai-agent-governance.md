@@ -20,8 +20,17 @@ sources:
   - raw/articles/2026-12-13-newsletter-site-digest.md
   - raw/articles/2026-12-14-newsletter-site-digest.md
   - raw/articles/2026-12-15-newsletter-site-digest.md
+  - raw/articles/2026-12-11-newsletter-site-digest.md
+  - raw/articles/2026-12-12-newsletter-site-digest.md
+  - raw/articles/2026-12-16-newsletter-site-digest.md
+  - raw/articles/2026-12-17-newsletter-site-digest.md
+  - raw/articles/2026-12-18-newsletter-site-digest.md
+  - raw/articles/2026-12-19-newsletter-site-digest.md
+  - raw/articles/2026-12-20-newsletter-site-digest.md
+  - raw/articles/2026-12-21-newsletter-site-digest.md
+  - raw/articles/2026-12-22-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-17
+updated: 2026-12-23
 confidence: medium
 draft: false
 ---
@@ -60,6 +69,12 @@ AI 에이전트 거버넌스는 모델의 능력보다 먼저, **무엇을 할 �
 일정·메일을 먼저 살피는 비서, 여러 사람이 같은 서비스 계정으로 조종하는 코딩 에이전트, 대화 안에서 결제까지 이어지는 에이전트는 모두 단순 질의응답보다 넓은 관찰·실행 권한을 요구한다. 이 경우에는 읽기·추천·초안과 예약·발권·결제를 분리하고, 알림 범위·공유 계정의 책임자·최종 결제 승인·취소와 이의제기 경로를 각각 명시해야 한다.^[raw/articles/2026-12-13-newsletter-site-digest.md]^[raw/articles/2026-12-15-newsletter-site-digest.md]
 
 에이전트 신원 인증(KYA) 논의는 이 경계를 기술적으로 보완하려는 시도지만, 신원 표식만으로 권한 위임의 정당성이나 서비스의 실제 안전성을 보장하지는 않는다. [[AI 평가와 인간 검증]]의 실행 기록과 [[AI 에이전트 자율성 vs 접근 통제]]의 단계적 권한 확대를 함께 적용한다.
+
+## 대리 구매는 검색 권한에서 끝나지 않는다
+
+2026-12-18~22 다이제스트의 쇼핑·결제 연동 사례는 에이전트가 상품을 찾아 주는 단계와 실제 거래를 성립시키는 단계를 분리해야 함을 보강한다. 상품 검색·추천은 제한된 읽기 권한으로 제공할 수 있지만, 결제수단 선택·주소 전달·주문 확정·환불은 사용자의 위임 범위, 판매자의 신뢰 정보, 취소·분쟁 처리 주체가 이어지는 별도 흐름이다.^[raw/articles/2026-12-18-newsletter-site-digest.md]^[raw/articles/2026-12-20-newsletter-site-digest.md]^[raw/articles/2026-12-22-newsletter-site-digest.md]
+
+따라서 대리 실행에는 `추천 → 비교 → 결제 직전 확인 → 주문 후 상태 확인`을 분리하고, 각 단계에 접근 가능한 정보·승인자·기록·취소 경로를 남긴다. 음성·화면·외부 페이지에서 들어온 지시처럼 신뢰 경계 밖의 입력은 곧바로 실행하지 않고, 목적과 거래 조건을 다시 확인한다. 이는 편리한 개인 비서에도 적용되며, 외부 서비스의 정책과 공식 연동 경로를 우회하지 않는 것이 전제다.
 
 ## 왜 필요한가
 

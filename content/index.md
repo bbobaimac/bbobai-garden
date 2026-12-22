@@ -6,7 +6,7 @@ tags:
   - llm-wiki
   - knowledge-management
 created: 2026-06-21
-updated: 2026-12-16
+updated: 2026-12-23
 draft: false
 ---
 
@@ -26,7 +26,7 @@ Quartz + GitHub Pages로 공개
 
 운영 원칙은 [[SCHEMA]]에 있습니다. 이 구조는 Andrej Karpathy의 [[LLM Wiki]] 패턴을 이 repo에 맞게 적용한 것입니다.
 
-> Last updated: 2026-12-17 | Total wiki pages: 19
+> Last updated: 2026-12-23 | Total wiki pages: 19
 
 ## Start here
 
@@ -60,7 +60,7 @@ Quartz + GitHub Pages로 공개
 4. [[AI 에이전트 자율성 vs 접근 통제]] — 위임 신원·권한·책임까지 포함해 자율성 범위를 정한다
 5. [[AI 인프라와 경제성]] — 토큰 단가 대신 완료당 총비용과 실행 환경을 함께 본다
 6. [[AI 에이전트에 무엇을 맡기기 전에 확인할까?]]
-7. 12월 13~15일 다이제스트의 선제형 비서·공동 에이전트·결제 연동 사례는 권한 설계를, 보상 해킹·기억 복구 사례는 [[AI 평가와 인간 검증]]의 실패 시나리오를 보강한다.
+7. 12월 13~22일 다이제스트의 선제형 비서·공동 에이전트·결제 연동 사례는 권한 설계를, 장기 실행의 목표 이탈·거짓 완료 보고 사례는 [[AI 평가와 인간 검증]]의 실패 시나리오를 보강한다.
 
 ## Raw sources
 
@@ -82,6 +82,15 @@ Quartz + GitHub Pages로 공개
 - `raw/articles/2026-12-13-newsletter-site-digest.md` — 2026-12-13 뉴스레터 3건·관심 사이트 새 글 13건 다이제스트
 - `raw/articles/2026-12-14-newsletter-site-digest.md` — 2026-12-14 뉴스레터 17건·관심 사이트 새 글 20건 다이제스트
 - `raw/articles/2026-12-15-newsletter-site-digest.md` — 2026-12-15 뉴스레터 14건·관심 사이트 새 글 14건 다이제스트
+- `raw/articles/2026-12-11-newsletter-site-digest.md` — 2026-12-11 관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-12-newsletter-site-digest.md` — 2026-12-12 뉴스레터·관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-16-newsletter-site-digest.md` — 2026-12-16 뉴스레터·관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-17-newsletter-site-digest.md` — 2026-12-17 뉴스레터·관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-18-newsletter-site-digest.md` — 2026-12-18 뉴스레터·관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-19-newsletter-site-digest.md` — 2026-12-19 관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-20-newsletter-site-digest.md` — 2026-12-20 관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-21-newsletter-site-digest.md` — 2026-12-21 뉴스레터·관심 사이트 새 글 다이제스트
+- `raw/articles/2026-12-22-newsletter-site-digest.md` — 2026-12-22 뉴스레터·관심 사이트 새 글 다이제스트
 
 ## Entities
 

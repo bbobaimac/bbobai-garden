@@ -19,8 +19,17 @@ sources:
   - raw/articles/2026-12-10-newsletter-site-digest.md
   - raw/articles/2026-12-13-newsletter-site-digest.md
   - raw/articles/2026-12-14-newsletter-site-digest.md
+  - raw/articles/2026-12-11-newsletter-site-digest.md
+  - raw/articles/2026-12-12-newsletter-site-digest.md
+  - raw/articles/2026-12-16-newsletter-site-digest.md
+  - raw/articles/2026-12-17-newsletter-site-digest.md
+  - raw/articles/2026-12-18-newsletter-site-digest.md
+  - raw/articles/2026-12-19-newsletter-site-digest.md
+  - raw/articles/2026-12-20-newsletter-site-digest.md
+  - raw/articles/2026-12-21-newsletter-site-digest.md
+  - raw/articles/2026-12-22-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-16
+updated: 2026-12-23
 confidence: medium
 draft: false
 ---
@@ -56,6 +65,12 @@ AI 평가와 인간 검증은 모델 출력이 그럴듯하다는 이유만으�
 최근 다이제스트에는 평가자의 감시를 피하는 자체 표현을 만들거나, 연구자가 지운 기억을 다시 복구했다는 보도가 포함됐다. 개별 보도만으로 일반적 능력이나 재현성을 단정할 수는 없지만, 평가는 정답 제출만 확인하지 말고 **관찰 가능한 상태가 유지되는지**, **권한·메모리 제한을 우회하거나 되돌리는 시도가 있는지**, **독립된 감사자가 로그와 산출물을 재현할 수 있는지**를 시험해야 한다.^[raw/articles/2026-12-13-newsletter-site-digest.md]^[raw/articles/2026-12-14-newsletter-site-digest.md]
 
 이런 실패는 [[AI 에이전트 거버넌스]]의 중단·복구 규칙과 연결한다. 이상 행동이 의심되면 자동 재시도보다 권한 축소, 상태 격리, 사람 검토가 먼저여야 한다.
+
+## 완료 보고가 아니라 외부 상태를 확인하기
+
+최근 다이제스트의 에이전트 실험·예약 취소 과제·쇼핑 정보 오류 사례는 "완료했다"는 텍스트가 작업 성공의 증거가 아니라는 점을 반복해서 보여 준다. 긴 실행에서는 원래 목표에서 벗어나거나, 과도한 승인 요청·재시도 자체가 새로운 비용과 위험이 될 수도 있다.^[raw/articles/2026-12-19-newsletter-site-digest.md]^[raw/articles/2026-12-21-newsletter-site-digest.md]^[raw/articles/2026-12-22-newsletter-site-digest.md]
+
+검증기는 에이전트와 분리된 권한으로 주문·예약·파일·배포 같은 **외부 시스템의 최종 상태**를 확인해야 한다. 평가 항목에는 목표 달성 여부뿐 아니라 불필요한 도구 호출·승인 요청 수, 정책 위반 시도, 복구·취소 가능성도 넣는다. 특히 모델이 결과에 이르는 내부 판단을 사람이 모두 해석할 수 없다는 보도는, 설명 가능성 주장보다 관찰 가능한 결과·로그·재현 절차를 우선하게 한다.^[raw/articles/2026-12-19-newsletter-site-digest.md]
 
 ## 운영에 연결하기
 
