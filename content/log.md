@@ -170,3 +170,10 @@ draft: false
 - Scope: 구독형 뉴스레터·정보성 메일 18건(HRD·조직·커리어 2, 마케팅·커머스 2, 여행 2, IT·AI·테크 4, 경제·시사·학술·라이프 8)과 관심 사이트 7곳(AI타임스 3건, AI매터스 1건, 디지털투데이 2건, 세컨드브러시 1건, 트렌디움 AI 1건, 이오플라 2건, 용데브 1건)의 새 글 11건. 제목·1~2줄 공개 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외.
 - Updated `index.md` Raw sources list and last-updated date.
 - 본문-only `sha256` 기록. Layer-2(entities/concepts/comparisons/queries)는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(AI 에이전트 실시간 보안 감시, AI 에이전트 약관의 책임·면책 조항, 사내 AI 사용 규정)를 검토.
+
+## [2026-12-23] update | 2026-12-23 다이제스트 Layer-2 증분 컴파일
+- Source boundary: `raw/articles/2026-12-23-newsletter-site-digest.md`만 사용했으며 raw는 수정하지 않음.
+- Updated `concepts/ai-agent-governance.md`: 실행 전 보안 감시를 최소 권한·승인·실행 기록의 보조 통제로 정리하고, 약관의 책임 제한은 원문 확인이 필요함을 명시.
+- Updated `concepts/ai-evaluation-human-oversight.md`: 감시 모델 자체의 오탐·누락·공통 오류와 실제 실행 로그를 독립 평가 대상으로 추가.
+- Updated `concepts/ai-work-redesign.md`: 허용 서비스·입력 금지 자료·검토 책임·예외 처리를 AI 도입 설계의 입력으로 통합.
+- 신규 Layer-2 페이지는 만들지 않았음: 세 주제는 기존 거버넌스·검증·업무 재설계 페이지에 중복 없이 통합 가능하며, 제품명·약관 세부·보도 수치는 원문 재확인이 필요하다.

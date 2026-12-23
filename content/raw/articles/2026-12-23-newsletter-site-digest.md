@@ -5,7 +5,7 @@ source_kind: note
 source_url: ""
 author: "Multiple sources (compiled digest)"
 ingested: 2026-12-23
-sha256: "4e39fc5fabe7c636f2170d27ee731a720f246df07b4021ac1cf8407c4da8e6f5"
+sha256: "7d02b3078ffd06ee338f67653d54c86f84bf5a238a77152f14f8a85c904c9fc5"
 draft: false
 ---
 
