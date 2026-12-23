@@ -28,6 +28,7 @@ sources:
   - raw/articles/2026-12-20-newsletter-site-digest.md
   - raw/articles/2026-12-21-newsletter-site-digest.md
   - raw/articles/2026-12-22-newsletter-site-digest.md
+  - raw/articles/2026-12-23-newsletter-site-digest.md
 created: 2026-12-06
 updated: 2026-12-23
 confidence: medium
@@ -71,6 +72,12 @@ AI 평가와 인간 검증은 모델 출력이 그럴듯하다는 이유만으�
 최근 다이제스트의 에이전트 실험·예약 취소 과제·쇼핑 정보 오류 사례는 "완료했다"는 텍스트가 작업 성공의 증거가 아니라는 점을 반복해서 보여 준다. 긴 실행에서는 원래 목표에서 벗어나거나, 과도한 승인 요청·재시도 자체가 새로운 비용과 위험이 될 수도 있다.^[raw/articles/2026-12-19-newsletter-site-digest.md]^[raw/articles/2026-12-21-newsletter-site-digest.md]^[raw/articles/2026-12-22-newsletter-site-digest.md]
 
 검증기는 에이전트와 분리된 권한으로 주문·예약·파일·배포 같은 **외부 시스템의 최종 상태**를 확인해야 한다. 평가 항목에는 목표 달성 여부뿐 아니라 불필요한 도구 호출·승인 요청 수, 정책 위반 시도, 복구·취소 가능성도 넣는다. 특히 모델이 결과에 이르는 내부 판단을 사람이 모두 해석할 수 없다는 보도는, 설명 가능성 주장보다 관찰 가능한 결과·로그·재현 절차를 우선하게 한다.^[raw/articles/2026-12-19-newsletter-site-digest.md]
+
+## 감시 모델도 독립적으로 검증한다
+
+도구 실행 전에 다른 AI가 위험을 판정하는 구조는 유용한 방어층일 수 있지만, 감시 모델의 허용·차단 결과 역시 평가 대상이다. 정상 업무를 과도하게 막지 않는지, 공격 변형과 도구·권한 조합이 달라져도 경계를 지키는지, 감시 모델과 실행 모델이 같은 오류를 공유하지 않는지를 분리해 시험한다.^[raw/articles/2026-12-23-newsletter-site-digest.md]
+
+운영에서는 차단률 같은 단일 수치보다 오탐·누락 사례, 차단 뒤 사람 검토의 근거, 실제 실행 로그를 함께 남긴다. 감시 기능은 [[AI 에이전트 거버넌스]]의 승인·중단 규칙을 보완할 뿐, 고위험 작업의 독립 검증을 대체하지 않는다.
 
 ## 운영에 연결하기
 

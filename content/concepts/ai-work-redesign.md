@@ -24,6 +24,7 @@ sources:
   - raw/articles/2026-12-19-newsletter-site-digest.md
   - raw/articles/2026-12-21-newsletter-site-digest.md
   - raw/articles/2026-12-22-newsletter-site-digest.md
+  - raw/articles/2026-12-23-newsletter-site-digest.md
 created: 2026-12-06
 updated: 2026-12-23
 confidence: medium
@@ -64,6 +65,12 @@ AI가 아낀 시간이 추가 업무로 즉시 재투입되면 총 근로시간�
 AI를 먼저 붙이는 대신, 시스템·데이터·판단 기준을 먼저 정비한 조직 사례와 기업 AI가 역할·관계의 최신 맥락을 놓친다는 사례는 같은 교훈을 준다. 자동화는 업무 흐름과 데이터 정의를 대신 만들어 주지 않는다.^[raw/articles/2026-12-16-newsletter-site-digest.md]^[raw/articles/2026-12-21-newsletter-site-digest.md]
 
 도입 순서는 `반복 업무와 예외를 관찰 → 입력 데이터와 책임자를 정리 → 작은 범위에서 보조 실행 → 독립 검증 → 재사용 가능한 절차로 확대`가 된다. 이때 사람의 사고를 통째로 대체하는 것이 아니라, 설명·검토·예외 판단을 유지하도록 역할을 나누어야 한다. AI 의존이 학습과 오류 발견 능력을 약화시킬 수 있다는 관찰도 이 단계에서 직접 수행할 판단과 AI 보조 판단을 분리할 이유가 된다.^[raw/articles/2026-12-18-newsletter-site-digest.md]
+
+## 사용 규정은 도입 후 문서가 아니라 설계 입력이다
+
+조직별 생성형 AI 사용 규정은 도입을 늦추기 위한 금지 목록이 아니라, 업무를 나눌 때 필요한 입력이다. 허용한 서비스와 사용 사례, 입력하면 안 되는 자료, 결과물의 최종 검토자, 위반과 예외의 처리 경로를 정해야 자동화 범위와 검토 비용을 현실적으로 설계할 수 있다.^[raw/articles/2026-12-23-newsletter-site-digest.md]
+
+무료 초안 도구나 제품별 기본 정책은 출발점일 뿐 조직의 법무·보안·업무 책임을 대신하지 않는다. 작은 보조 업무부터 적용하고, 실제 오류·예외·재작업 기록을 바탕으로 규정과 업무 절차를 함께 갱신한다.
 
 ## Related
 
