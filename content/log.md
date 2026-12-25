@@ -164,3 +164,9 @@ draft: false
 - Updated `concepts/ai-agent-governance.md`, `ai-evaluation-human-oversight.md`, `ai-work-redesign.md`, `ai-infrastructure-economics.md`, and `comparisons/ai-agent-autonomy-vs-access-control.md`.
 - Synthesized recurring themes: 대리 실행의 권한·승인·취소 경계, 완료 보고 대신 외부 상태 검증, 자동화 전 데이터·책임 정비, 사용량과 검증된 ROI의 분리, 신뢰되지 않은 입력을 실행 명령과 분리하는 원칙.
 - Updated `index.md` catalog, reading path, and date. 기존 페이지로 중복 없이 통합 가능한 반복 주제라 신규 Layer-2 페이지는 만들지 않았다. 시점 의존적인 제품·시장·수치 주장은 raw source에 보존하며 원문 재확인이 필요하다.
+
+## [2026-12-25] ingest | 2026-12-25 뉴스레터·관심 사이트 다이제스트
+- Added `raw/articles/2026-12-25-newsletter-site-digest.md`.
+- Scope: 구독형 뉴스레터·정보성 메일 6건(HRD·커리어·생산성 1, 마케팅 1, IT·AI·테크 2, 경제·소비·학술 2)과 관심 사이트 6곳(AI타임스 4건, TechRadar 3건, 트렌디움 AI 1건, 요즘IT 매거진 2건, 이오플라 3건, 용데브 1건)의 새 글 14건. 제목·1~2줄 공개 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외.
+- Updated `index.md` Raw sources list and last-updated date.
+- 본문-only `sha256` 기록. Layer-2(entities/concepts/comparisons/queries)는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(AI 학습 데이터 투명성 규제, AI 자기개선(RSI) 통제와 국제 협약, 양자내성암호 전환 시한, AI 에이전트 스킬 보안)를 검토.
