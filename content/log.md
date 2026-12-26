@@ -164,3 +164,9 @@ draft: false
 - Updated `concepts/ai-agent-governance.md`, `ai-evaluation-human-oversight.md`, `ai-work-redesign.md`, `ai-infrastructure-economics.md`, and `comparisons/ai-agent-autonomy-vs-access-control.md`.
 - Synthesized recurring themes: 대리 실행의 권한·승인·취소 경계, 완료 보고 대신 외부 상태 검증, 자동화 전 데이터·책임 정비, 사용량과 검증된 ROI의 분리, 신뢰되지 않은 입력을 실행 명령과 분리하는 원칙.
 - Updated `index.md` catalog, reading path, and date. 기존 페이지로 중복 없이 통합 가능한 반복 주제라 신규 Layer-2 페이지는 만들지 않았다. 시점 의존적인 제품·시장·수치 주장은 raw source에 보존하며 원문 재확인이 필요하다.
+
+## [2026-12-26] ingest | 2026-12-26 뉴스레터·관심 사이트 다이제스트
+- Added `raw/articles/2026-12-26-newsletter-site-digest.md`.
+- Scope: 구독형 뉴스레터·정보성 메일 4건(여행 1, 에세이·인문 1, IT·AI·테크 1, 학술 1)과 관심 사이트 8곳(AI타임스 4건, AI매터스 4건, 디지털투데이 2건, 세컨드브러시 1건, 이오플라 3건, 요즘IT 매거진 4건, TechRadar 2건, 용데브 2건)의 새 글 22건. 제목·1~2줄 공개 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외.
+- Updated `index.md` Raw sources list and last-updated date.
+- 본문-only `sha256` 기록. Layer-2(entities/concepts/comparisons/queries)는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(AI의 법적 인격 부정과 책임 귀속, 데이터센터 자금 조달·차입 리스크, 멀티 에이전트 협업과 검증 병목, AI 챗봇의 환자 반박에 따른 안전 조언 철회)를 검토.
