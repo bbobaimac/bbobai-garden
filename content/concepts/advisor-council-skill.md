@@ -11,7 +11,7 @@ tags:
 sources:
   - raw/articles/peter-yang-advisor-skill.md
 created: 2026-07-06
-updated: 2026-07-06
+updated: 2026-12-27
 confidence: medium
 draft: false
 ---
@@ -104,7 +104,7 @@ Workers: source notes 작성, concept page 작성, index/log 갱신
 Verifier: Quartz build, GitHub Pages 배포 URL 확인
 ```
 
-이때 Council은 특히 공개 발행 리스크를 줄인다. raw source에 전문 transcript를 넣지 않고 source notes만 저장하는 결정도 이런 gate에서 나온다. 이는 [[LLM Wiki]]와 [[Knowledge Compounding]]을 공개 repo에서 안전하게 운영하기 위한 방식이다.
+이때 Council은 특히 공개 발행 리스크를 줄인다. raw source에 전문 transcript를 넣지 않고 source notes만 저장하는 결정도 이런 gate에서 나온다. 이는 [[concepts/llm-wiki|LLM Wiki]]와 [[Knowledge Compounding]]을 공개 repo에서 안전하게 운영하기 위한 방식이다.
 
 ## 예시 B: 여행 매니저 `luxBBtravel` 군집
 
@@ -255,5 +255,5 @@ Learnings = 시스템이 시간이 지날수록 좋아지는 기억
 - [[agent-work-operating-system|AI Agent Work Operating System]]
 - [[fable-worthy-work|Peter Yang의 Fable-worthy Work 전략]]
 - [[Loop Engineering]]
-- [[LLM Wiki]]
+- [[concepts/llm-wiki|LLM Wiki]]
 - [[Knowledge Compounding]]

@@ -10,7 +10,7 @@ tags:
 sources:
   - raw/articles/hpd-loop-engineering.md
 created: 2026-06-22
-updated: 2026-12-17
+updated: 2026-12-27
 confidence: medium
 draft: false
 ---
@@ -44,7 +44,7 @@ draft: false
 
 ### 2. Memory
 
-루프가 매번 같은 시행착오를 반복하지 않도록 이전 결과, 실패 원인, 선호 규칙, 작업 맥락을 저장하는 장치다. [[LLM Wiki]]처럼 raw source를 구조화된 wiki page로 바꾸는 방식도 장기 기억을 만드는 루프의 한 형태다.
+루프가 매번 같은 시행착오를 반복하지 않도록 이전 결과, 실패 원인, 선호 규칙, 작업 맥락을 저장하는 장치다. [[concepts/llm-wiki|LLM Wiki]]처럼 raw source를 구조화된 wiki page로 바꾸는 방식도 장기 기억을 만드는 루프의 한 형태다.
 
 ### 3. Observation / Log
 
@@ -109,5 +109,5 @@ schema, 링크, Quartz build 검사
 ## Related
 
 - [[agent-work-operating-system|AI Agent Work Operating System]]
-- [[LLM Wiki]]
+- [[concepts/llm-wiki|LLM Wiki]]
 - [[Knowledge Compounding]]

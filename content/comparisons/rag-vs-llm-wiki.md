@@ -10,14 +10,14 @@ tags:
 sources:
   - raw/articles/karpathy-llm-wiki.md
 created: 2026-07-06
-updated: 2026-07-06
+updated: 2026-12-27
 confidence: medium
 draft: false
 ---
 
 # RAG vs LLM Wiki
 
-[[LLM Wiki]]는 일반적인 RAG와 비슷해 보이지만 작동 방식이 다르다. 둘 다 raw document를 활용하지만, 지식이 축적되는 위치가 다르다.
+[[concepts/llm-wiki|LLM Wiki]]는 일반적인 RAG와 비슷해 보이지만 작동 방식이 다르다. 둘 다 raw document를 활용하지만, 지식이 축적되는 위치가 다르다.
 
 ## 핵심 차이
 
@@ -77,7 +77,7 @@ content/SCHEMA.md, index.md, log.md
 
 ## Related
 
-- [[LLM Wiki]]
+- [[concepts/llm-wiki|LLM Wiki]]
 - [[Knowledge Compounding]]
 - [[SCHEMA]]
 - [[agent-work-operating-system|AI Agent Work Operating System]]

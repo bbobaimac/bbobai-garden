@@ -9,14 +9,14 @@ tags:
 sources:
   - raw/articles/karpathy-llm-wiki.md
 created: 2026-06-21
-updated: 2026-06-21
+updated: 2026-12-27
 confidence: medium
 draft: false
 ---
 
 # Andrej Karpathy
 
-Andrej Karpathy는 AI 연구자이자 교육자로, 개인 지식 기반을 LLM이 유지하는 [[LLM Wiki]] 패턴을 제안했다.
+Andrej Karpathy는 AI 연구자이자 교육자로, 개인 지식 기반을 LLM이 유지하는 [[concepts/llm-wiki|LLM Wiki]] 패턴을 제안했다.
 
 이 repo에서는 그의 LLM Wiki 아이디어를 [[SCHEMA]]와 폴더 구조로 구체화해 사용한다.
 
@@ -26,6 +26,6 @@ Karpathy의 제안에서 중요한 점은 Obsidian을 IDE처럼, LLM을 wiki mai
 
 ## Related
 
-- [[LLM Wiki]]
+- [[concepts/llm-wiki|LLM Wiki]]
 - [[Knowledge Compounding]]
 - [[SCHEMA]]

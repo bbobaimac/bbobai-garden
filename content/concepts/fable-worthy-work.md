@@ -11,7 +11,7 @@ tags:
 sources:
   - raw/articles/peter-yang-fable-worthy-work.md
 created: 2026-07-06
-updated: 2026-07-06
+updated: 2026-12-27
 confidence: medium
 draft: false
 ---
@@ -177,7 +177,7 @@ Fable에게 기대할 수 있는 결과:
 
 좋은 사용은 전체 프로젝트와 목표를 보고 중요한 일을 판단하거나, 출시 전 치명적 문제를 찾거나, 3개월 전략을 데이터 기반으로 점검하거나, 복잡한 개인 OS를 감사하거나, 더 싼 모델이 실행할 수 있는 완성도 높은 계획을 만드는 것이다.
 
-즉 Fable의 가치는 “더 좋은 문장”이 아니라 **큰 맥락에서의 판단 품질**에 있다. 이 전략은 [[LLM Wiki]]처럼 지식을 누적하는 시스템에서도 중요하다. 좋은 모델을 매번 검색과 요약에 태우는 대신, 이미 누적된 자료를 바탕으로 고차원 판단을 하게 해야 [[Knowledge Compounding]]이 일어난다.
+즉 Fable의 가치는 “더 좋은 문장”이 아니라 **큰 맥락에서의 판단 품질**에 있다. 이 전략은 [[concepts/llm-wiki|LLM Wiki]]처럼 지식을 누적하는 시스템에서도 중요하다. 좋은 모델을 매번 검색과 요약에 태우는 대신, 이미 누적된 자료를 바탕으로 고차원 판단을 하게 해야 [[Knowledge Compounding]]이 일어난다.
 
 ## bbobai's Garden에 적용하기
 
@@ -194,5 +194,5 @@ bbobai's Garden과 Hermes 운영에 적용하면 Fable-worthy work는 다음과 
 ## Related
 
 - [[Loop Engineering]]
-- [[LLM Wiki]]
+- [[concepts/llm-wiki|LLM Wiki]]
 - [[Knowledge Compounding]]

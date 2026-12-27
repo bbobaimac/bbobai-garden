@@ -14,7 +14,7 @@ sources:
   - raw/articles/peter-yang-fable-worthy-work.md
   - raw/articles/peter-yang-advisor-skill.md
 created: 2026-07-06
-updated: 2026-07-06
+updated: 2026-12-27
 confidence: medium
 draft: false
 ---
@@ -54,7 +54,7 @@ source capture
 
 ## 1. LLM Wiki: 기억의 구조
 
-[[LLM Wiki]]는 raw source를 매번 query-time에 다시 검색하는 대신, LLM이 읽은 내용을 `entities/`, `concepts/`, `comparisons/`, `queries/`로 컴파일하게 한다. 이 방식은 [[Knowledge Compounding]]을 만든다. 읽은 자료가 채팅창에 사라지지 않고, 다음 판단의 기반이 된다.
+[[concepts/llm-wiki|LLM Wiki]]는 raw source를 매번 query-time에 다시 검색하는 대신, LLM이 읽은 내용을 `entities/`, `concepts/`, `comparisons/`, `queries/`로 컴파일하게 한다. 이 방식은 [[Knowledge Compounding]]을 만든다. 읽은 자료가 채팅창에 사라지지 않고, 다음 판단의 기반이 된다.
 
 ## 2. Loop Engineering: 반복 실행의 구조
 
@@ -112,7 +112,7 @@ trigger → action → verifier → memory/log → stop condition
 
 ## Related
 
-- [[LLM Wiki]]
+- [[concepts/llm-wiki|LLM Wiki]]
 - [[Loop Engineering]]
 - [[fable-worthy-work|Peter Yang의 Fable-worthy Work 전략]]
 - [[advisor-council-skill|Peter Yang의 Advisor/Council Skill과 멀티 에이전트 의사결정 구조]]

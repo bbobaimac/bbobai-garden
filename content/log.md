@@ -5,7 +5,7 @@ tags:
   - llm-wiki
   - log
 created: 2026-06-21
-updated: 2026-07-06
+updated: 2026-12-27
 draft: false
 ---
 
@@ -164,3 +164,8 @@ draft: false
 - Updated `concepts/ai-agent-governance.md`, `ai-evaluation-human-oversight.md`, `ai-work-redesign.md`, `ai-infrastructure-economics.md`, and `comparisons/ai-agent-autonomy-vs-access-control.md`.
 - Synthesized recurring themes: 대리 실행의 권한·승인·취소 경계, 완료 보고 대신 외부 상태 검증, 자동화 전 데이터·책임 정비, 사용량과 검증된 ROI의 분리, 신뢰되지 않은 입력을 실행 명령과 분리하는 원칙.
 - Updated `index.md` catalog, reading path, and date. 기존 페이지로 중복 없이 통합 가능한 반복 주제라 신규 Layer-2 페이지는 만들지 않았다. 시점 의존적인 제품·시장·수치 주장은 raw source에 보존하며 원문 재확인이 필요하다.
+
+## [2026-12-27] lint | LLM Wiki wikilink 대상 명시
+- `raw/articles/karpathy-llm-wiki.md`와 `concepts/llm-wiki.md`의 같은 제목으로 인한 모호성을 해소했다. raw는 변경하지 않고 Layer-2 및 `index.md`의 모호했던 LLM Wiki 링크를 `[[concepts/llm-wiki|LLM Wiki]]`로 명시했다.
+- Updated `comparisons/rag-vs-llm-wiki.md`, `concepts/advisor-council-skill.md`, `concepts/agent-work-operating-system.md`, `concepts/ai-trust-provenance-authenticity.md`, `concepts/fable-worthy-work.md`, `concepts/knowledge-compounding.md`, `concepts/loop-engineering.md`, `entities/andrej-karpathy.md`, `entities/peter-yang.md`, and `index.md`.
+- Raw Markdown 27개(README 제외)의 body-only SHA-256, Layer-2 19개 페이지의 frontmatter·태그·source·링크·index 수록을 점검했다. raw 해시 불일치는 없었다.

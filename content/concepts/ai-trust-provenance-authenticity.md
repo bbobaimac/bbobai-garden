@@ -16,7 +16,7 @@ sources:
   - raw/articles/2026-12-08-newsletter-site-digest.md
   - raw/articles/2026-12-09-newsletter-site-digest.md
 created: 2026-12-06
-updated: 2026-12-10
+updated: 2026-12-27
 confidence: medium
 draft: false
 ---
@@ -40,11 +40,11 @@ AI 콘텐츠의 신뢰는 생성 여부만 표시해서 확보되지 않는다. 
 
 ## 왜 위키에 중요한가
 
-[[LLM Wiki]]는 원문을 그대로 재배포하는 공간이 아니라, 출처를 잃지 않고 재사용 가능한 지식으로 컴파일하는 공간이다. 따라서 [[AI 평가와 인간 검증]]과 함께 작동해야 하며, 정정·삭제·재평가가 가능한 구조가 필요하다.
+[[concepts/llm-wiki|LLM Wiki]]는 원문을 그대로 재배포하는 공간이 아니라, 출처를 잃지 않고 재사용 가능한 지식으로 컴파일하는 공간이다. 따라서 [[AI 평가와 인간 검증]]과 함께 작동해야 하며, 정정·삭제·재평가가 가능한 구조가 필요하다.
 
 ## Related
 
 - [[AI 평가와 인간 검증]]
-- [[LLM Wiki]]
+- [[concepts/llm-wiki|LLM Wiki]]
 - [[Google]]
 - [[AI 에이전트 거버넌스]]

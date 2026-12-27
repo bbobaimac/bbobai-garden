@@ -11,7 +11,7 @@ sources:
   - raw/articles/peter-yang-fable-worthy-work.md
   - raw/articles/peter-yang-advisor-skill.md
 created: 2026-07-06
-updated: 2026-07-06
+updated: 2026-12-27
 confidence: medium
 draft: false
 ---
@@ -25,7 +25,7 @@ Peter Yang은 AI builder와 creator를 위한 실전 workflow를 공유하는 �
 
 ## 이 가든에서의 의미
 
-Peter Yang의 자료는 [[Loop Engineering]]과 [[LLM Wiki]] 사이를 연결한다. 단순히 AI에게 질문을 잘하는 방법이 아니라, AI가 반복적으로 좋은 판단을 하도록 **맥락, 역할, 검증, 학습 파일**을 설계하는 방법을 보여준다.
+Peter Yang의 자료는 [[Loop Engineering]]과 [[concepts/llm-wiki|LLM Wiki]] 사이를 연결한다. 단순히 AI에게 질문을 잘하는 방법이 아니라, AI가 반복적으로 좋은 판단을 하도록 **맥락, 역할, 검증, 학습 파일**을 설계하는 방법을 보여준다.
 
 특히 bbobai's Garden 관점에서는 다음 질문으로 이어진다.
 

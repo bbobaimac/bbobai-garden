@@ -6,7 +6,7 @@ tags:
   - llm-wiki
   - knowledge-management
 created: 2026-06-21
-updated: 2026-12-23
+updated: 2026-12-27
 draft: false
 ---
 
@@ -24,15 +24,15 @@ LLM이 entity · concept · comparison · query page 생성/갱신
 Quartz + GitHub Pages로 공개
 ```
 
-운영 원칙은 [[SCHEMA]]에 있습니다. 이 구조는 Andrej Karpathy의 [[LLM Wiki]] 패턴을 이 repo에 맞게 적용한 것입니다.
+운영 원칙은 [[SCHEMA]]에 있습니다. 이 구조는 Andrej Karpathy의 [[concepts/llm-wiki|LLM Wiki]] 패턴을 이 repo에 맞게 적용한 것입니다.
 
-> Last updated: 2026-12-23 | Total wiki pages: 19
+> Last updated: 2026-12-27 | Total wiki pages: 19
 
 ## Start here
 
 - [[SCHEMA]] — LLM이 이 위키를 유지하는 규칙
 - [[log]] — ingest, query, lint 기록
-- [[LLM Wiki]] — Karpathy식 LLM-maintained wiki 개념
+- [[concepts/llm-wiki|LLM Wiki]] — Karpathy식 LLM-maintained wiki 개념
 - [[agent-work-operating-system|AI Agent Work Operating System]] — 현재 raw source들을 하나의 업무 운영체계 관점으로 묶은 상위 지도
 - [[Knowledge Compounding]] — 읽은 자료가 누적 지식으로 변환되는 원리
 
@@ -40,7 +40,7 @@ Quartz + GitHub Pages로 공개
 
 ### 1. 이 가든 자체를 이해하기
 
-1. [[LLM Wiki]]
+1. [[concepts/llm-wiki|LLM Wiki]]
 2. [[Knowledge Compounding]]
 3. [[RAG vs LLM Wiki]]
 4. [[SCHEMA]]
@@ -106,7 +106,7 @@ Quartz + GitHub Pages로 공개
 - [[advisor-council-skill|Peter Yang의 Advisor/Council Skill과 멀티 에이전트 의사결정 구조]] — 개인 AI 참모와 관점별 Council을 멀티 에이전트 업무 운영체계로 확장하는 방법
 - [[fable-worthy-work|Peter Yang의 Fable-worthy Work 전략]] — Fable 5 같은 최고급 모델을 큰 맥락·장기 판단·출시 감사·전략 설계에 아껴 쓰는 모델 라우팅 전략
 - [[Knowledge Compounding]] — 자료를 매번 다시 검색하지 않고 구조화된 지식으로 축적하는 방식
-- [[LLM Wiki]] — raw source와 query-time RAG 사이에 지속 갱신되는 markdown wiki를 두는 패턴
+- [[concepts/llm-wiki|LLM Wiki]] — raw source와 query-time RAG 사이에 지속 갱신되는 markdown wiki를 두는 패턴
 - [[Loop Engineering]] — AI 에이전트가 반복 실행할 trigger, action, verifier, memory, stop condition을 설계하는 방법론
 - [[AI 에이전트 거버넌스]] — 권한·승인·기록·중단 조건을 함께 설계하는 운영 원칙
 - [[AI 평가와 인간 검증]] — AI 결과와 에이전트 행동을 배포 전·후에 검증하는 실무 원칙
