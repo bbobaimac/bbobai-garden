@@ -169,3 +169,9 @@ draft: false
 - `raw/articles/karpathy-llm-wiki.md`와 `concepts/llm-wiki.md`의 같은 제목으로 인한 모호성을 해소했다. raw는 변경하지 않고 Layer-2 및 `index.md`의 모호했던 LLM Wiki 링크를 `[[concepts/llm-wiki|LLM Wiki]]`로 명시했다.
 - Updated `comparisons/rag-vs-llm-wiki.md`, `concepts/advisor-council-skill.md`, `concepts/agent-work-operating-system.md`, `concepts/ai-trust-provenance-authenticity.md`, `concepts/fable-worthy-work.md`, `concepts/knowledge-compounding.md`, `concepts/loop-engineering.md`, `entities/andrej-karpathy.md`, `entities/peter-yang.md`, and `index.md`.
 - Raw Markdown 27개(README 제외)의 body-only SHA-256, Layer-2 19개 페이지의 frontmatter·태그·source·링크·index 수록을 점검했다. raw 해시 불일치는 없었다.
+
+## [2026-12-27] ingest | 2026-12-27 뉴스레터·관심 사이트 다이제스트
+- Added `raw/articles/2026-12-27-newsletter-site-digest.md`.
+- Scope: 구독형 뉴스레터·정보성 메일 5건(여행 2, 에세이·인문 1, 지역·이벤트 1, 학술 1)과 관심 사이트 6곳(AI타임스 4건, 디지털투데이 2건, 이오플라 2건, 요즘IT 매거진 2건, TechRadar 2건, 용데브 2건)의 새 글 14건. 제목·1~2줄 공개 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외.
+- Updated `index.md` Raw sources list (last-updated 날짜 2026-12-27은 기존 lint 항목에서 이미 반영).
+- 본문-only `sha256` 기록. Layer-2(entities/concepts/comparisons/queries)는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(에이전트 하네스 자기개선과 통제 이탈·보상 해킹, HBM4E·양자내성 서명 전환, 토큰 경제의 수익 기반 재편, AI 에이전트 검색 가격 책정과 쇼핑 에이전트 협상, 공공 SI 표준정의서의 AI 코딩 기준화, K-FDE 인력 정책)를 검토.
