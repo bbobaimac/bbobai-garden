@@ -169,3 +169,9 @@ draft: false
 - `raw/articles/karpathy-llm-wiki.md`와 `concepts/llm-wiki.md`의 같은 제목으로 인한 모호성을 해소했다. raw는 변경하지 않고 Layer-2 및 `index.md`의 모호했던 LLM Wiki 링크를 `[[concepts/llm-wiki|LLM Wiki]]`로 명시했다.
 - Updated `comparisons/rag-vs-llm-wiki.md`, `concepts/advisor-council-skill.md`, `concepts/agent-work-operating-system.md`, `concepts/ai-trust-provenance-authenticity.md`, `concepts/fable-worthy-work.md`, `concepts/knowledge-compounding.md`, `concepts/loop-engineering.md`, `entities/andrej-karpathy.md`, `entities/peter-yang.md`, and `index.md`.
 - Raw Markdown 27개(README 제외)의 body-only SHA-256, Layer-2 19개 페이지의 frontmatter·태그·source·링크·index 수록을 점검했다. raw 해시 불일치는 없었다.
+
+## [2026-12-29] ingest | 2026-12-29 뉴스레터·관심 사이트 다이제스트
+- Added `raw/articles/2026-12-29-newsletter-site-digest.md`.
+- Scope: 구독형 뉴스레터·정보성 메일 11건(HRD 1, 마케팅 1, 여행 1, IT·AI·비즈니스 3, 시사·경제 4, 라이프·에세이 1)과 관심 사이트 8곳(AI타임스 3건, AI매터스 2건, 디지털투데이 2건, 세컨드브러시 1건, 트렌디움 AI 1건, 이오플라 3건, 요즘IT 매거진 4건, TechRadar 2건)의 새 글 18건. 제목·1~2줄 공개 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외. flex AX Hub는 새 글 없음, 용데브는 접근 차단으로 미수집.
+- Updated `index.md` Raw sources list and last-updated date.
+- 본문-only `sha256` 기록. Layer-2(entities/concepts/comparisons/queries)는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(클로드 기기 점검 논란과 에이전트 권한 경계, AI 에이전트 완료 보고 불신과 외부 상태 검증, 양자내성암호의 플랫폼 전환, AI 추천 누락 대응 콘텐츠 구조)를 검토.
