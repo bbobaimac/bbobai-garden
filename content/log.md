@@ -169,3 +169,9 @@ draft: false
 - `raw/articles/karpathy-llm-wiki.md`와 `concepts/llm-wiki.md`의 같은 제목으로 인한 모호성을 해소했다. raw는 변경하지 않고 Layer-2 및 `index.md`의 모호했던 LLM Wiki 링크를 `[[concepts/llm-wiki|LLM Wiki]]`로 명시했다.
 - Updated `comparisons/rag-vs-llm-wiki.md`, `concepts/advisor-council-skill.md`, `concepts/agent-work-operating-system.md`, `concepts/ai-trust-provenance-authenticity.md`, `concepts/fable-worthy-work.md`, `concepts/knowledge-compounding.md`, `concepts/loop-engineering.md`, `entities/andrej-karpathy.md`, `entities/peter-yang.md`, and `index.md`.
 - Raw Markdown 27개(README 제외)의 body-only SHA-256, Layer-2 19개 페이지의 frontmatter·태그·source·링크·index 수록을 점검했다. raw 해시 불일치는 없었다.
+
+## [2027-01-01] ingest | 2027-01-01 뉴스레터·관심 사이트 다이제스트
+- Added `raw/articles/2027-01-01-newsletter-site-digest.md`.
+- Scope: 구독형 뉴스레터·정보성 메일 4건(Trip.com, MIT 테크놀로지 리뷰, Business Insider Today, Google Scholar Alerts)과 관심 사이트 7곳(AI타임스 4건, AI매터스 4건, 디지털투데이 2건, 요즘IT 매거진 2건, 이오플라 2건, TechRadar 1건, 용데브(트렌드) 1건)의 새 글 16건. 제목·1~2줄 공개 요약·원문 링크만 수록하고 수신자 주소·개인 이름·구독 관리 링크·트래킹 파라미터·운영 메타데이터는 제외.
+- Updated `index.md` Raw sources list and last-updated date.
+- 본문-only `sha256` 기록. Layer-2(entities/concepts/comparisons/queries)는 이번 증분에서 갱신하지 않음 — 다음 컴파일 단계에서 후보 주제(AI 에이전트 보안과 자율성 경계, AI 모델 가중치 수정·자기개선, 전력망·인프라 병목 최적화, 정보보안·공급망 연구)를 검토.
